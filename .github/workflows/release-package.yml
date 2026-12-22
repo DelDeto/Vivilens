@@ -1,0 +1,29 @@
+name: One-off VIVILENS production build
+on:
+  push:
+    branches: [release/vivilens-media-1f56696-build]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    env:
+      VITE_SUPABASE_URL: https://qovmjpafxlabeamvblkc.supabase.co
+      VITE_SUPABASE_PUBLISHABLE_KEY: sb_publishable_lRr9fD9D2xBOjdA9GvLgcg_PYdT_oiH
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 1f566964c0fed91e9e68ea45226b61b1320fe62f
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:pages
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vivilens-pages-1f56696
+          path: dist/
+          include-hidden-files: true
+          retention-days: 1
+          if-no-files-found: error
