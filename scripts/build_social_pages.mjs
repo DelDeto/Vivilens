@@ -23,3 +23,13 @@ await fs.writeFile(path.join(dist,'sitemap.xml'),'<?xml version="1.0" encoding="
 await fs.writeFile(path.join(dist,'sitemap-images.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">'+images+'</urlset>');
 await fs.writeFile(path.join(dist,'robots.txt'),'User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /account\nDisallow: /checkout\nDisallow: /order/\nDisallow: /__app-shell\nSitemap: '+SITE_ORIGIN+'/sitemap.xml\nSitemap: '+SITE_ORIGIN+'/sitemap-images.xml\n');
 console.log('SEO HTML: '+products.length+' products, '+seoCollections.length+' collections, '+seoGuides.length+' guides; '+urls.length+' sitemap URLs. Offers require live edge data.');
+
+
+// The 48 unapproved products remain in the repository for review only.
+// Keep their preview page and photo files out of every production build.
+await fs.rm(path.join(dist,'media-preview','index.html'),{force:true});
+const draftMedia=JSON.parse(await fs.readFile(path.join(root,'catalog/product_media_import_draft.json'),'utf8'));
+for(const item of draftMedia.filter(p=>!p.existing)){
+ if(!/^[a-z0-9-]{1,128}$/.test(item.slug))throw new Error('Invalid draft product slug');
+ await fs.rm(path.join(dist,'media-preview','products',item.slug),{recursive:true,force:true});
+}
