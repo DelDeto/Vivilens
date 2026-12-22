@@ -1,0 +1,36 @@
+name: VIVILENS visual v2 preview
+on:
+  push:
+    branches: [feature/vivilens-visual-v2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    if: github.ref == 'refs/heads/feature/vivilens-visual-v2'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build:pages
+      - run: npm run check:seo
+      - name: Upload preview build
+        uses: actions/upload-artifact@v4
+        with:
+          name: visual-v2-preview-dist
+          path: dist/
+          retention-days: 7
+      - name: Deploy preview only if existing Cloudflare token is configured
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ea442a00e47070491dd2dc643d0bbf11
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "No existing Cloudflare token; use artifact for preview deployment."
+          else
+            npx --no-install wrangler pages deploy dist --project-name vivilens --branch feature/vivilens-visual-v2
+          fi
