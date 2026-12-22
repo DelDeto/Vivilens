@@ -5,7 +5,7 @@ import {ArrowLeft,ArrowRight,ChevronLeft,ChevronRight,ImagePlus,LoaderCircle,Mov
 export function ProductGallery({product,images=[]}){
  const cover=String(product?.image_url||'');
  const verifiedCover=cover&&!cover.includes('unsplash.com')&&!cover.includes('placehold.co');
- const groups=productMediaGroups(product,images),[album,setAlbum]=useState('primary');
+ const groups=productMediaGroups(product,images,{draftView:true}),[album,setAlbum]=useState('primary');
  const slides = (groups.primary.length || groups.other.length) ? groups[album] : (verifiedCover ? [{id:'cover',image_url:cover,alt_text:'Ảnh lens '+product.name}] : []);
  const [current,setCurrent]=useState(0),[zoom,setZoom]=useState(false),touch=useRef(null);
  useEffect(()=>{setCurrent(0);setZoom(false);setAlbum('primary')},[product?.id]);
