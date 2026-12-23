@@ -4,6 +4,7 @@ import {eyesFromLandmarks,sourcePoint,smoothEyes} from '../src/tryon/geometry.js
 import {profiles,profileFor,tryOnPath,validatePhoto,filterProfiles,profilePage} from '../src/tryon/profiles.js';
 import {supportsTryOn,tryOnSlugs} from '../src/tryon/links.js';
 import {sampleEyePalette} from '../src/tryon/sample.js';
+import auditProfiles from '../catalog/tryon_profiles.json' with {type:'json'};
 import catalog from '../catalog/seo_catalog.json' with {type:'json'};
 import {routeFromPath,pathForPage} from '../src/routing.js';
 import {socialMetadata} from '../src/social.js';
@@ -38,9 +39,9 @@ test('every public product has its own photo-sourced color profile and valid dee
  assert.deepEqual(tryOnSlugs,profiles.map(p=>p.slug));
  for(const p of profiles){
   const product=catalog.find(c=>c.slug===p.slug);assert.ok(product);assert.equal(p.name,product.name);assert.equal(p.color,product.color);assert.equal(p.image,product.image_url);
-  assert.equal(p.mode,'color-only');assert.match(p.source.sha256,/^[0-9a-f]{64}$/);for(const c of Object.values(p.palette))assert.match(c,/^#[0-9a-f]{6}$/);
-  assert.ok([product.image_url,...product.images.map(i=>i.image_url)].includes(p.source.url));assert.ok(p.source.sampleEyes.length>0);assert.ok(p.source.pixelsPerBand.every(n=>n>=20));
-  for(const eye of p.source.sampleEyes){assert.ok(eye.x>0&&eye.x<1&&eye.y>0&&eye.y<1&&eye.rx>0&&eye.ry>0)}
+  assert.equal(p.mode,'color-only');assert.equal(p.source,undefined);const source=auditProfiles.find(a=>a.slug===p.slug).source;assert.match(source.sha256,/^[0-9a-f]{64}$/);for(const c of Object.values(p.palette))assert.match(c,/^#[0-9a-f]{6}$/);
+  assert.ok([product.image_url,...product.images.map(i=>i.image_url)].includes(source.url));assert.ok(source.sampleEyes.length>0);assert.ok(source.pixelsPerBand.every(n=>n>=20));
+  for(const eye of source.sampleEyes){assert.ok(eye.x>0&&eye.x<1&&eye.y>0&&eye.y<1&&eye.rx>0&&eye.ry>0)}
   assert.ok(supportsTryOn(p.slug));assert.equal(tryOnPath(p.slug),'/try-on?lens='+p.slug);
  }
 });

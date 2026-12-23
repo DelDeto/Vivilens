@@ -33,4 +33,20 @@ for(const item of draftMedia.filter(p=>!p.existing)){
  if(!/^[a-z0-9-]{1,128}$/.test(item.slug))throw new Error('Invalid draft product slug');
  const directory=path.join(dist,'media-preview','products',item.slug);
  if(process.env.VITE_VIVILENS_UPCOMING_PREVIEW!=='true')await fs.rm(directory,{recursive:true,force:true});
+ else for(const file of await fs.readdir(directory).catch(e=>e.code==='ENOENT'?[]:Promise.reject(e))){
+  if(!file.endsWith('.webp'))continue;
+  const filepath=path.join(directory,file);
+  // Strip EXIF/XMP chunks without re-encoding or changing ICC color profiles.
+  const b=await fs.readFile(filepath);
+  if(b.toString('ascii',0,4)!=='RIFF'||b.toString('ascii',8,12)!=='WEBP')throw Error('Invalid WebP '+file);
+  const chunks=[];let removed=false;
+  for(let offset=12;offset+8<=b.length;){
+   const tag=b.toString('ascii',offset,offset+4),size=b.readUInt32LE(offset+4),end=offset+8+size+(size%2);
+   if(end>b.length)throw Error('Invalid WebP chunk '+file);
+   if(tag==='EXIF'||tag==='XMP ')removed=true;
+   else {const chunk=Buffer.from(b.subarray(offset,end));if(tag==='VP8X')chunk[8]&=~0x0c;chunks.push(chunk);}
+   offset=end;
+  }
+  if(removed){const header=Buffer.from(b.subarray(0,12)),body=Buffer.concat(chunks);header.writeUInt32LE(body.length+4,4);await fs.writeFile(filepath,Buffer.concat([header,body]));}
+ }
 }

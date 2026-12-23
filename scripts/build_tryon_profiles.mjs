@@ -65,5 +65,6 @@ if(missing.length)throw new Error('Review iris samples for: '+missing.join(', ')
 const featured=['milk-tea-brown','fairy-gray','fairy-pink','mist-blue','olive-brown','bubble-brown'];
 profiles.sort((a,b)=>{const ai=featured.indexOf(a.slug),bi=featured.indexOf(b.slug);return ai<0&&bi<0?a.name.localeCompare(b.name,'en'):ai<0?1:bi<0?-1:ai-bi});
 await fs.writeFile(path.join(root,'catalog/tryon_profiles.json'),JSON.stringify(profiles,null,2)+'\n');
+await fs.writeFile(path.join(root,'catalog/tryon_runtime_profiles.json'),JSON.stringify(profiles.map(({slug,name,color,image,mode,palette})=>({slug,name,color,image,mode,palette})),null,2)+'\n');
 await fs.writeFile(path.join(root,'catalog/tryon_index.json'),JSON.stringify(profiles.map(p=>p.slug),null,2)+'\n');
 console.log(`${profiles.length} product-specific photo-sampled color profiles written; original photos unchanged.`);

@@ -1,4 +1,4 @@
-import profiles from '../../catalog/tryon_profiles.json' with {type:'json'};
+import profiles from '../../catalog/tryon_runtime_profiles.json' with {type:'json'};
 export {profiles};
 export const profileFor=slug=>profiles.find(p=>p.slug===slug)||null;
 export {tryOnPath} from './links.js';

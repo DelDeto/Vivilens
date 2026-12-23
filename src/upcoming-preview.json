@@ -23,8 +23,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-trueblue/01.webp",
-        "alt_text": "TRUE BLUE – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_2452.JPG"
+        "alt_text": "TRUE BLUE – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-trueblue-draft-3",
@@ -32,8 +31,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-trueblue/03.webp",
-        "alt_text": "TRUE BLUE – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_5724.JPG"
+        "alt_text": "TRUE BLUE – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-trueblue-draft-4",
@@ -41,8 +39,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-trueblue/04.webp",
-        "alt_text": "TRUE BLUE – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_8139.HEIC"
+        "alt_text": "TRUE BLUE – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -70,8 +67,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-mochaview/01.webp",
-        "alt_text": "MOCHA VIEW – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_2680.HEIC"
+        "alt_text": "MOCHA VIEW – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-mochaview-draft-3",
@@ -79,8 +75,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-mochaview/03.webp",
-        "alt_text": "MOCHA VIEW – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_1388.JPG"
+        "alt_text": "MOCHA VIEW – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-mochaview-draft-4",
@@ -88,8 +83,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-mochaview/04.webp",
-        "alt_text": "MOCHA VIEW – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của DSCF9702.JPG"
+        "alt_text": "MOCHA VIEW – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -117,8 +111,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-lovelypink/01.webp",
-        "alt_text": "Lovely pink – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_2585.JPG"
+        "alt_text": "Lovely pink – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-lovelypink-draft-2",
@@ -126,8 +119,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-lovelypink/02.webp",
-        "alt_text": "Lovely pink – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_2586.JPG"
+        "alt_text": "Lovely pink – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-lovelypink-draft-3",
@@ -135,8 +127,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-lovelypink/03.webp",
-        "alt_text": "Lovely pink – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_2587.JPG"
+        "alt_text": "Lovely pink – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-lovelypink-draft-4",
@@ -144,8 +135,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-lovelypink/04.webp",
-        "alt_text": "Lovely pink – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_2584.JPG"
+        "alt_text": "Lovely pink – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -173,8 +163,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-musegreen/01.webp",
-        "alt_text": "Muse Green – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_7719.JPEG"
+        "alt_text": "Muse Green – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-musegreen-draft-2",
@@ -182,8 +171,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-musegreen/02.webp",
-        "alt_text": "Muse Green – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_7625(1).JPEG"
+        "alt_text": "Muse Green – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-musegreen-draft-4",
@@ -191,8 +179,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-musegreen/04.webp",
-        "alt_text": "Muse Green – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_7677.JPEG"
+        "alt_text": "Muse Green – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -220,8 +207,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-stormygray/01.webp",
-        "alt_text": "Stormy Gray – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_5396.JPG"
+        "alt_text": "Stormy Gray – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-stormygray-draft-2",
@@ -229,8 +215,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-stormygray/02.webp",
-        "alt_text": "Stormy Gray – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_6071.JPG"
+        "alt_text": "Stormy Gray – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-stormygray-draft-3",
@@ -238,8 +223,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-stormygray/03.webp",
-        "alt_text": "Stormy Gray – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_5594.JPG"
+        "alt_text": "Stormy Gray – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-stormygray-draft-4",
@@ -247,8 +231,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-stormygray/04.webp",
-        "alt_text": "Stormy Gray – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_5250.JPG"
+        "alt_text": "Stormy Gray – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -276,8 +259,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-glassyviolet/01.webp",
-        "alt_text": "Glassy Violet – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "445360227_17852862852198635_2064463474975540780_n.jpeg"
+        "alt_text": "Glassy Violet – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-glassyviolet-draft-2",
@@ -285,8 +267,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-glassyviolet/02.webp",
-        "alt_text": "Glassy Violet – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_1913.jpeg"
+        "alt_text": "Glassy Violet – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-glassyviolet-draft-3",
@@ -294,8 +275,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-glassyviolet/03.webp",
-        "alt_text": "Glassy Violet – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_1046.jpeg"
+        "alt_text": "Glassy Violet – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-glassyviolet-draft-4",
@@ -303,8 +283,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-glassyviolet/04.webp",
-        "alt_text": "Glassy Violet – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_1879.PNG"
+        "alt_text": "Glassy Violet – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -332,8 +311,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-softmeshblue/01.webp",
-        "alt_text": "Soft Mesh Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_8484.JPG"
+        "alt_text": "Soft Mesh Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-softmeshblue-draft-2",
@@ -341,8 +319,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-softmeshblue/02.webp",
-        "alt_text": "Soft Mesh Blue – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_2202.HEIC"
+        "alt_text": "Soft Mesh Blue – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-softmeshblue-draft-3",
@@ -350,8 +327,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-softmeshblue/03.webp",
-        "alt_text": "Soft Mesh Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_5662.JPG"
+        "alt_text": "Soft Mesh Blue – 03 Lens trên mắt người mẫu"
       }
     ]
   },
@@ -379,8 +355,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-moonbeige/01.webp",
-        "alt_text": "Moon Beige – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_4615.HEIC"
+        "alt_text": "Moon Beige – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-moonbeige-draft-2",
@@ -388,8 +363,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-moonbeige/02.webp",
-        "alt_text": "Moon Beige – 02 Cận cảnh vân lens",
-        "source_filename": "DSC06882.JPG"
+        "alt_text": "Moon Beige – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-moonbeige-draft-3",
@@ -397,8 +371,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-moonbeige/03.webp",
-        "alt_text": "Moon Beige – 03 Lens trên mắt người mẫu",
-        "source_filename": "MOON BEIGE.jpg (2).png"
+        "alt_text": "Moon Beige – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-moonbeige-draft-4",
@@ -406,8 +379,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-moonbeige/04.webp",
-        "alt_text": "Moon Beige – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của After.jpeg"
+        "alt_text": "Moon Beige – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -435,8 +407,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-glassyblue/01.webp",
-        "alt_text": "Glassy Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_2020.jpeg"
+        "alt_text": "Glassy Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-glassyblue-draft-2",
@@ -444,8 +415,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-glassyblue/02.webp",
-        "alt_text": "Glassy Blue – 02 Cận cảnh vân lens",
-        "source_filename": "443889845_468085165630395_8783114240596783945_n.jpeg"
+        "alt_text": "Glassy Blue – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-glassyblue-draft-3",
@@ -453,8 +423,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-glassyblue/03.webp",
-        "alt_text": "Glassy Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_1817.jpeg"
+        "alt_text": "Glassy Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-glassyblue-draft-4",
@@ -462,8 +431,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-glassyblue/04.webp",
-        "alt_text": "Glassy Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_1592.jpeg"
+        "alt_text": "Glassy Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -491,8 +459,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-smoothieblue/01.webp",
-        "alt_text": "Smoothie Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_4857.JPG"
+        "alt_text": "Smoothie Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-smoothieblue-draft-3",
@@ -500,8 +467,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-smoothieblue/03.webp",
-        "alt_text": "Smoothie Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_4859.JPG"
+        "alt_text": "Smoothie Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-smoothieblue-draft-4",
@@ -509,8 +475,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-smoothieblue/04.webp",
-        "alt_text": "Smoothie Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_4853.JPG"
+        "alt_text": "Smoothie Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -538,8 +503,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-smoothiegray/01.webp",
-        "alt_text": "Smoothie Gray – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_4881.JPG"
+        "alt_text": "Smoothie Gray – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-smoothiegray-draft-3",
@@ -547,8 +511,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-smoothiegray/03.webp",
-        "alt_text": "Smoothie Gray – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_4879.JPG"
+        "alt_text": "Smoothie Gray – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-smoothiegray-draft-4",
@@ -556,8 +519,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-smoothiegray/04.webp",
-        "alt_text": "Smoothie Gray – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_4883.JPG"
+        "alt_text": "Smoothie Gray – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -585,8 +547,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-tokyblue/01.webp",
-        "alt_text": "Toky Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_6161.JPG"
+        "alt_text": "Toky Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-tokyblue-draft-3",
@@ -594,8 +555,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-tokyblue/03.webp",
-        "alt_text": "Toky Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_7504.HEIC"
+        "alt_text": "Toky Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-tokyblue-draft-4",
@@ -603,8 +563,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-tokyblue/04.webp",
-        "alt_text": "Toky Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của DSCF9861.JPG"
+        "alt_text": "Toky Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -632,8 +591,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-smoothiebrown/01.webp",
-        "alt_text": "Smoothie Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_4665.JPG"
+        "alt_text": "Smoothie Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-smoothiebrown-draft-3",
@@ -641,8 +599,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-smoothiebrown/03.webp",
-        "alt_text": "Smoothie Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_4659.JPG"
+        "alt_text": "Smoothie Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-smoothiebrown-draft-4",
@@ -650,8 +607,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-smoothiebrown/04.webp",
-        "alt_text": "Smoothie Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_4658.JPG"
+        "alt_text": "Smoothie Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -679,8 +635,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-cloudkissblue/01.webp",
-        "alt_text": "Cloud Kiss Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_0909.JPG"
+        "alt_text": "Cloud Kiss Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-cloudkissblue-draft-3",
@@ -688,8 +643,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-cloudkissblue/03.webp",
-        "alt_text": "Cloud Kiss Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_0439.JPG"
+        "alt_text": "Cloud Kiss Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-cloudkissblue-draft-4",
@@ -697,8 +651,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-cloudkissblue/04.webp",
-        "alt_text": "Cloud Kiss Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_6791.JPG"
+        "alt_text": "Cloud Kiss Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -726,8 +679,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-xamtay/01.webp",
-        "alt_text": "Xám Tây – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_0989.JPG"
+        "alt_text": "Xám Tây – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-xamtay-draft-3",
@@ -735,8 +687,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-xamtay/03.webp",
-        "alt_text": "Xám Tây – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_0988.JPG"
+        "alt_text": "Xám Tây – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-xamtay-draft-4",
@@ -744,8 +695,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-xamtay/04.webp",
-        "alt_text": "Xám Tây – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_0990.JPG"
+        "alt_text": "Xám Tây – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -773,8 +723,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-glassyred/01.webp",
-        "alt_text": "Glassy Red – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_1505.jpeg"
+        "alt_text": "Glassy Red – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-glassyred-draft-2",
@@ -782,8 +731,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-glassyred/02.webp",
-        "alt_text": "Glassy Red – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_1907.jpeg"
+        "alt_text": "Glassy Red – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-glassyred-draft-3",
@@ -791,8 +739,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-glassyred/03.webp",
-        "alt_text": "Glassy Red – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_1094.jpeg"
+        "alt_text": "Glassy Red – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-glassyred-draft-4",
@@ -800,8 +747,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-glassyred/04.webp",
-        "alt_text": "Glassy Red – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_1292.jpeg"
+        "alt_text": "Glassy Red – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -829,8 +775,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-xamvien/01.webp",
-        "alt_text": "Xám Viền – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "131FA9B6-3563-40DA-A0B2-E408F70B9681.jpg"
+        "alt_text": "Xám Viền – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-xamvien-draft-3",
@@ -838,8 +783,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-xamvien/03.webp",
-        "alt_text": "Xám Viền – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_3315.PNG"
+        "alt_text": "Xám Viền – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-xamvien-draft-4",
@@ -847,8 +791,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-xamvien/04.webp",
-        "alt_text": "Xám Viền – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "3FF86398-2B0F-4C32-B426-BB72DB44A6B6.jpg"
+        "alt_text": "Xám Viền – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -876,8 +819,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-tearsviolet/01.webp",
-        "alt_text": "Tears Violet – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_5779.PNG"
+        "alt_text": "Tears Violet – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-tearsviolet-draft-2",
@@ -885,8 +827,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-tearsviolet/02.webp",
-        "alt_text": "Tears Violet – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_3121.JPG"
+        "alt_text": "Tears Violet – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-tearsviolet-draft-3",
@@ -894,8 +835,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-tearsviolet/03.webp",
-        "alt_text": "Tears Violet – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_4828.JPG"
+        "alt_text": "Tears Violet – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-tearsviolet-draft-4",
@@ -903,8 +843,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-tearsviolet/04.webp",
-        "alt_text": "Tears Violet – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_5542.PNG"
+        "alt_text": "Tears Violet – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -932,8 +871,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-tokybrown/01.webp",
-        "alt_text": "Toky Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_7378.JPEG"
+        "alt_text": "Toky Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-tokybrown-draft-2",
@@ -941,8 +879,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-tokybrown/02.webp",
-        "alt_text": "Toky Brown – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_7369.JPEG"
+        "alt_text": "Toky Brown – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-tokybrown-draft-3",
@@ -950,8 +887,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-tokybrown/03.webp",
-        "alt_text": "Toky Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_2663.JPG"
+        "alt_text": "Toky Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-tokybrown-draft-4",
@@ -959,8 +895,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-tokybrown/04.webp",
-        "alt_text": "Toky Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_7345.JPEG"
+        "alt_text": "Toky Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -988,8 +923,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-rainbowbrown/01.webp",
-        "alt_text": "Rainbow Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_5151.PNG"
+        "alt_text": "Rainbow Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-rainbowbrown-draft-2",
@@ -997,8 +931,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-rainbowbrown/02.webp",
-        "alt_text": "Rainbow Brown – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_5145.PNG"
+        "alt_text": "Rainbow Brown – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-rainbowbrown-draft-3",
@@ -1006,8 +939,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-rainbowbrown/03.webp",
-        "alt_text": "Rainbow Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_5197.JPG"
+        "alt_text": "Rainbow Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-rainbowbrown-draft-4",
@@ -1015,8 +947,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-rainbowbrown/04.webp",
-        "alt_text": "Rainbow Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_5137.JPG"
+        "alt_text": "Rainbow Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1044,8 +975,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-lattebrown/01.webp",
-        "alt_text": "Latte Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_3142.JPG"
+        "alt_text": "Latte Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-lattebrown-draft-3",
@@ -1053,8 +983,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-lattebrown/03.webp",
-        "alt_text": "Latte Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_3143.JPG"
+        "alt_text": "Latte Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-lattebrown-draft-4",
@@ -1062,8 +991,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-lattebrown/04.webp",
-        "alt_text": "Latte Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_3144.JPG"
+        "alt_text": "Latte Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1091,8 +1019,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-cloudkissbrown/01.webp",
-        "alt_text": "CLOUD KISS BROWN – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_3504.JPG"
+        "alt_text": "CLOUD KISS BROWN – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-cloudkissbrown-draft-3",
@@ -1100,8 +1027,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-cloudkissbrown/03.webp",
-        "alt_text": "CLOUD KISS BROWN – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_3336.JPG"
+        "alt_text": "CLOUD KISS BROWN – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-cloudkissbrown-draft-4",
@@ -1109,8 +1035,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-cloudkissbrown/04.webp",
-        "alt_text": "CLOUD KISS BROWN – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của att.PBrrmYRn0Mx3ySVwDTTfexaq8rNA8UfLsh0h-RFFC5s.JPG"
+        "alt_text": "CLOUD KISS BROWN – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1138,8 +1063,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-starviolet/01.webp",
-        "alt_text": "Star Violet – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_9940.PNG"
+        "alt_text": "Star Violet – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-starviolet-draft-2",
@@ -1147,8 +1071,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-starviolet/02.webp",
-        "alt_text": "Star Violet – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_9882.JPG"
+        "alt_text": "Star Violet – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-starviolet-draft-3",
@@ -1156,8 +1079,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-starviolet/03.webp",
-        "alt_text": "Star Violet – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_9948.PNG"
+        "alt_text": "Star Violet – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-starviolet-draft-4",
@@ -1165,8 +1087,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-starviolet/04.webp",
-        "alt_text": "Star Violet – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_5855.JPG"
+        "alt_text": "Star Violet – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1194,8 +1115,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-skyveliblue/01.webp",
-        "alt_text": "Sky Veli Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của Bản sao của Untitled Session2389.jpg"
+        "alt_text": "Sky Veli Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-skyveliblue-draft-2",
@@ -1203,8 +1123,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-skyveliblue/02.webp",
-        "alt_text": "Sky Veli Blue – 02 Cận cảnh vân lens",
-        "source_filename": "Bản sao của SKY VELI BLUE (20).jpg"
+        "alt_text": "Sky Veli Blue – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-skyveliblue-draft-3",
@@ -1212,8 +1131,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-skyveliblue/03.webp",
-        "alt_text": "Sky Veli Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của Bản sao của Untitled Session3044.jpg"
+        "alt_text": "Sky Veli Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-skyveliblue-draft-4",
@@ -1221,8 +1139,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-skyveliblue/04.webp",
-        "alt_text": "Sky Veli Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của Bản sao của Untitled Session3015.jpg"
+        "alt_text": "Sky Veli Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1250,8 +1167,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-fairyred/01.webp",
-        "alt_text": "Fairy Red – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_0302.JPEG"
+        "alt_text": "Fairy Red – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-fairyred-draft-3",
@@ -1259,8 +1175,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-fairyred/03.webp",
-        "alt_text": "Fairy Red – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_0255.JPEG"
+        "alt_text": "Fairy Red – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-fairyred-draft-4",
@@ -1268,8 +1183,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-fairyred/04.webp",
-        "alt_text": "Fairy Red – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_0211.JPEG"
+        "alt_text": "Fairy Red – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1297,8 +1211,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-nautaysang/01.webp",
-        "alt_text": "Nâu Tây Sáng – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_2589.PNG"
+        "alt_text": "Nâu Tây Sáng – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-nautaysang-draft-3",
@@ -1306,8 +1219,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-nautaysang/03.webp",
-        "alt_text": "Nâu Tây Sáng – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_2590.PNG"
+        "alt_text": "Nâu Tây Sáng – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-nautaysang-draft-4",
@@ -1315,8 +1227,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-nautaysang/04.webp",
-        "alt_text": "Nâu Tây Sáng – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_2591.PNG"
+        "alt_text": "Nâu Tây Sáng – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1344,8 +1255,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-glamonolive/01.webp",
-        "alt_text": "Glam On Olive – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_8264.JPG"
+        "alt_text": "Glam On Olive – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-glamonolive-draft-2",
@@ -1353,8 +1263,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-glamonolive/02.webp",
-        "alt_text": "Glam On Olive – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_0965.HEIC"
+        "alt_text": "Glam On Olive – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-glamonolive-draft-3",
@@ -1362,8 +1271,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-glamonolive/03.webp",
-        "alt_text": "Glam On Olive – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_7892.JPG"
+        "alt_text": "Glam On Olive – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-glamonolive-draft-4",
@@ -1371,8 +1279,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-glamonolive/04.webp",
-        "alt_text": "Glam On Olive – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của Cận mắt.png"
+        "alt_text": "Glam On Olive – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1400,8 +1307,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-creamyviolet/01.webp",
-        "alt_text": "Creamy Violet – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_9041.JPEG"
+        "alt_text": "Creamy Violet – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-creamyviolet-draft-2",
@@ -1409,8 +1315,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-creamyviolet/02.webp",
-        "alt_text": "Creamy Violet – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_7088.JPEG"
+        "alt_text": "Creamy Violet – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-creamyviolet-draft-3",
@@ -1418,8 +1323,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-creamyviolet/03.webp",
-        "alt_text": "Creamy Violet – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_7063.JPEG"
+        "alt_text": "Creamy Violet – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-creamyviolet-draft-4",
@@ -1427,8 +1331,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-creamyviolet/04.webp",
-        "alt_text": "Creamy Violet – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_8940.PNG"
+        "alt_text": "Creamy Violet – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1456,8 +1359,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-milkbrown/01.webp",
-        "alt_text": "Milk Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_5590.PNG"
+        "alt_text": "Milk Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-milkbrown-draft-3",
@@ -1465,8 +1367,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-milkbrown/03.webp",
-        "alt_text": "Milk Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_8262.PNG"
+        "alt_text": "Milk Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-milkbrown-draft-4",
@@ -1474,8 +1375,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-milkbrown/04.webp",
-        "alt_text": "Milk Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_3662.JPG"
+        "alt_text": "Milk Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1503,8 +1403,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-linenshadegray/01.webp",
-        "alt_text": "Linen Shade Gray – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_3783.HEIC"
+        "alt_text": "Linen Shade Gray – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-linenshadegray-draft-2",
@@ -1512,8 +1411,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-linenshadegray/02.webp",
-        "alt_text": "Linen Shade Gray – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_2215.HEIC"
+        "alt_text": "Linen Shade Gray – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-linenshadegray-draft-3",
@@ -1521,8 +1419,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-linenshadegray/03.webp",
-        "alt_text": "Linen Shade Gray – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_2880.JPG"
+        "alt_text": "Linen Shade Gray – 03 Lens trên mắt người mẫu"
       }
     ]
   },
@@ -1550,8 +1447,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-flowersviolet/01.webp",
-        "alt_text": "Flowers Violet – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_9662.JPEG"
+        "alt_text": "Flowers Violet – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-flowersviolet-draft-2",
@@ -1559,8 +1455,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-flowersviolet/02.webp",
-        "alt_text": "Flowers Violet – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_9341.JPEG"
+        "alt_text": "Flowers Violet – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-flowersviolet-draft-3",
@@ -1568,8 +1463,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-flowersviolet/03.webp",
-        "alt_text": "Flowers Violet – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_9322.JPEG"
+        "alt_text": "Flowers Violet – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-flowersviolet-draft-4",
@@ -1577,8 +1471,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-flowersviolet/04.webp",
-        "alt_text": "Flowers Violet – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_9135.JPEG"
+        "alt_text": "Flowers Violet – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1606,8 +1499,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-metrogray/01.webp",
-        "alt_text": "METRO GRAY – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_8102.JPG"
+        "alt_text": "METRO GRAY – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-metrogray-draft-3",
@@ -1615,8 +1507,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-metrogray/03.webp",
-        "alt_text": "METRO GRAY – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_5708.JPG"
+        "alt_text": "METRO GRAY – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-metrogray-draft-4",
@@ -1624,8 +1515,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-metrogray/04.webp",
-        "alt_text": "METRO GRAY – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_8131.HEIC"
+        "alt_text": "METRO GRAY – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1653,8 +1543,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-blinkgray/01.webp",
-        "alt_text": "Blink Gray – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_5471.PNG"
+        "alt_text": "Blink Gray – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-blinkgray-draft-3",
@@ -1662,8 +1551,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-blinkgray/03.webp",
-        "alt_text": "Blink Gray – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_5470.PNG"
+        "alt_text": "Blink Gray – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-blinkgray-draft-4",
@@ -1671,8 +1559,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-blinkgray/04.webp",
-        "alt_text": "Blink Gray – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_9942.PNG"
+        "alt_text": "Blink Gray – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1700,8 +1587,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-seasaltblue/01.webp",
-        "alt_text": "Sea Salt Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_5800.JPG"
+        "alt_text": "Sea Salt Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-seasaltblue-draft-3",
@@ -1709,8 +1595,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-seasaltblue/03.webp",
-        "alt_text": "Sea Salt Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_1028.HEIC"
+        "alt_text": "Sea Salt Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-seasaltblue-draft-4",
@@ -1718,8 +1603,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-seasaltblue/04.webp",
-        "alt_text": "Sea Salt Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_9964.JPG"
+        "alt_text": "Sea Salt Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1747,8 +1631,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-xamtrong/01.webp",
-        "alt_text": "Xám trong – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_2603.PNG"
+        "alt_text": "Xám trong – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-xamtrong-draft-3",
@@ -1756,8 +1639,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-xamtrong/03.webp",
-        "alt_text": "Xám trong – 03 Lens trên mắt người mẫu",
-        "source_filename": "977F3EB9-69CE-4F52-BF58-5A45698B83B0.jpg"
+        "alt_text": "Xám trong – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-xamtrong-draft-4",
@@ -1765,8 +1647,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-xamtrong/04.webp",
-        "alt_text": "Xám trong – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "FEDAB068-2224-4461-A38B-77F1733711CA.jpg"
+        "alt_text": "Xám trong – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1794,8 +1675,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-prefairypink142/01.webp",
-        "alt_text": "PRE FAIRY PINK 14.2 – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_1432.JPEG"
+        "alt_text": "PRE FAIRY PINK 14.2 – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-prefairypink142-draft-3",
@@ -1803,8 +1683,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-prefairypink142/03.webp",
-        "alt_text": "PRE FAIRY PINK 14.2 – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_7040.JPG"
+        "alt_text": "PRE FAIRY PINK 14.2 – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-prefairypink142-draft-4",
@@ -1812,8 +1691,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-prefairypink142/04.webp",
-        "alt_text": "PRE FAIRY PINK 14.2 – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "26755840_Unknown.jpeg"
+        "alt_text": "PRE FAIRY PINK 14.2 – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1841,8 +1719,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-memorypink/01.webp",
-        "alt_text": "Memory Pink – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_4945.HEIC"
+        "alt_text": "Memory Pink – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-memorypink-draft-2",
@@ -1850,8 +1727,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-memorypink/02.webp",
-        "alt_text": "Memory Pink – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_2113.HEIC"
+        "alt_text": "Memory Pink – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-memorypink-draft-3",
@@ -1859,8 +1735,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-memorypink/03.webp",
-        "alt_text": "Memory Pink – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của IMG_8270.JPG"
+        "alt_text": "Memory Pink – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-memorypink-draft-4",
@@ -1868,8 +1743,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-memorypink/04.webp",
-        "alt_text": "Memory Pink – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_7960.JPG"
+        "alt_text": "Memory Pink – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1897,8 +1771,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-nauvien/01.webp",
-        "alt_text": "Nâu Viền – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_1409.JPG"
+        "alt_text": "Nâu Viền – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-nauvien-draft-3",
@@ -1906,8 +1779,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-nauvien/03.webp",
-        "alt_text": "Nâu Viền – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_1408.JPG"
+        "alt_text": "Nâu Viền – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-nauvien-draft-4",
@@ -1915,8 +1787,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-nauvien/04.webp",
-        "alt_text": "Nâu Viền – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_0488.JPG"
+        "alt_text": "Nâu Viền – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1944,8 +1815,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-woodybrown/01.webp",
-        "alt_text": "Woody Brown – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của Untitled Session2556.jpg"
+        "alt_text": "Woody Brown – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-woodybrown-draft-3",
@@ -1953,8 +1823,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-woodybrown/03.webp",
-        "alt_text": "Woody Brown – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của Untitled Session2606.jpg"
+        "alt_text": "Woody Brown – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-woodybrown-draft-4",
@@ -1962,8 +1831,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-woodybrown/04.webp",
-        "alt_text": "Woody Brown – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_9659.PNG"
+        "alt_text": "Woody Brown – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -1991,8 +1859,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-ennhenhang/01.webp",
-        "alt_text": "Đen nhẹ nhàng – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_1111.JPG"
+        "alt_text": "Đen nhẹ nhàng – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-ennhenhang-draft-3",
@@ -2000,8 +1867,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-ennhenhang/03.webp",
-        "alt_text": "Đen nhẹ nhàng – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_8367.JPG"
+        "alt_text": "Đen nhẹ nhàng – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-ennhenhang-draft-4",
@@ -2009,8 +1875,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-ennhenhang/04.webp",
-        "alt_text": "Đen nhẹ nhàng – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "EDE1D9BD-DFC8-42E0-8BB5-F9A593D85D6F.jpeg"
+        "alt_text": "Đen nhẹ nhàng – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2038,8 +1903,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-cloudkissviolet/01.webp",
-        "alt_text": "CLOUD KISS VIOLET – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_8561.HEIC"
+        "alt_text": "CLOUD KISS VIOLET – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-cloudkissviolet-draft-2",
@@ -2047,8 +1911,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-cloudkissviolet/02.webp",
-        "alt_text": "CLOUD KISS VIOLET – 02 Cận cảnh vân lens",
-        "source_filename": "DSC06857.JPG"
+        "alt_text": "CLOUD KISS VIOLET – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-cloudkissviolet-draft-3",
@@ -2056,8 +1919,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-cloudkissviolet/03.webp",
-        "alt_text": "CLOUD KISS VIOLET – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_3507.JPG"
+        "alt_text": "CLOUD KISS VIOLET – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-cloudkissviolet-draft-4",
@@ -2065,8 +1927,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-cloudkissviolet/04.webp",
-        "alt_text": "CLOUD KISS VIOLET – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_1112.JPG"
+        "alt_text": "CLOUD KISS VIOLET – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2094,8 +1955,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-ashengray/01.webp",
-        "alt_text": "Ashen Gray – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_8052.HEIC"
+        "alt_text": "Ashen Gray – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-ashengray-draft-2",
@@ -2103,8 +1963,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-ashengray/02.webp",
-        "alt_text": "Ashen Gray – 02 Cận cảnh vân lens",
-        "source_filename": "DSC05935.JPG"
+        "alt_text": "Ashen Gray – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-ashengray-draft-3",
@@ -2112,8 +1971,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-ashengray/03.webp",
-        "alt_text": "Ashen Gray – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của Bản sao của IMG_4088.JPG"
+        "alt_text": "Ashen Gray – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-ashengray-draft-4",
@@ -2121,8 +1979,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-ashengray/04.webp",
-        "alt_text": "Ashen Gray – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_7753.JPG"
+        "alt_text": "Ashen Gray – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2150,8 +2007,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-warmhaze/01.webp",
-        "alt_text": "Warm Haze – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của Untitled Session2171.jpg"
+        "alt_text": "Warm Haze – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-warmhaze-draft-2",
@@ -2159,8 +2015,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-warmhaze/02.webp",
-        "alt_text": "Warm Haze – 02 Cận cảnh vân lens",
-        "source_filename": "Bản sao của WARN HAZ (11).jpg"
+        "alt_text": "Warm Haze – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-warmhaze-draft-3",
@@ -2168,8 +2023,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-warmhaze/03.webp",
-        "alt_text": "Warm Haze – 03 Lens trên mắt người mẫu",
-        "source_filename": "Bản sao của Bản sao của Untitled Session2201.jpg"
+        "alt_text": "Warm Haze – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-warmhaze-draft-4",
@@ -2177,8 +2031,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-warmhaze/04.webp",
-        "alt_text": "Warm Haze – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "Bản sao của IMG_3876.JPG"
+        "alt_text": "Warm Haze – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2206,8 +2059,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-green/01.webp",
-        "alt_text": "Green – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_9927.PNG"
+        "alt_text": "Green – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-green-draft-2",
@@ -2215,8 +2067,7 @@
         "role": 2,
         "role_label": "Cận cảnh vân lens",
         "image_url": "/media-preview/products/draft-green/02.webp",
-        "alt_text": "Green – 02 Cận cảnh vân lens",
-        "source_filename": "IMG_4092.JPG"
+        "alt_text": "Green – 02 Cận cảnh vân lens"
       },
       {
         "id": "draft-green-draft-3",
@@ -2224,8 +2075,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-green/03.webp",
-        "alt_text": "Green – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_8281.PNG"
+        "alt_text": "Green – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-green-draft-4",
@@ -2233,8 +2083,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-green/04.webp",
-        "alt_text": "Green – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_4758.JPG"
+        "alt_text": "Green – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2262,8 +2111,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-oatbrown/01.webp",
-        "alt_text": "OAT BROWN – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "IMG_4998(1).JPG"
+        "alt_text": "OAT BROWN – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-oatbrown-draft-3",
@@ -2271,8 +2119,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-oatbrown/03.webp",
-        "alt_text": "OAT BROWN – 03 Lens trên mắt người mẫu",
-        "source_filename": "IMG_7603.JPG"
+        "alt_text": "OAT BROWN – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-oatbrown-draft-4",
@@ -2280,8 +2127,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-oatbrown/04.webp",
-        "alt_text": "OAT BROWN – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "IMG_8175.HEIC"
+        "alt_text": "OAT BROWN – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
@@ -2309,8 +2155,7 @@
         "role": 1,
         "role_label": "Ảnh đại diện sản phẩm",
         "image_url": "/media-preview/products/draft-peaceblue/01.webp",
-        "alt_text": "Peace Blue – 01 Ảnh đại diện sản phẩm",
-        "source_filename": "Bản sao của IMG_7017.JPG"
+        "alt_text": "Peace Blue – 01 Ảnh đại diện sản phẩm"
       },
       {
         "id": "draft-peaceblue-draft-3",
@@ -2318,8 +2163,7 @@
         "role": 3,
         "role_label": "Lens trên mắt người mẫu",
         "image_url": "/media-preview/products/draft-peaceblue/03.webp",
-        "alt_text": "Peace Blue – 03 Lens trên mắt người mẫu",
-        "source_filename": " IMG_0025.JPEG"
+        "alt_text": "Peace Blue – 03 Lens trên mắt người mẫu"
       },
       {
         "id": "draft-peaceblue-draft-4",
@@ -2327,8 +2171,7 @@
         "role": 4,
         "role_label": "Ảnh tổng thể / cận mắt",
         "image_url": "/media-preview/products/draft-peaceblue/04.webp",
-        "alt_text": "Peace Blue – 04 Ảnh tổng thể / cận mắt",
-        "source_filename": "quality_restoration_20250909004022590.JPEG"
+        "alt_text": "Peace Blue – 04 Ảnh tổng thể / cận mắt"
       }
     ]
   },
