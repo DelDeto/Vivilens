@@ -83,3 +83,29 @@ body:has(.vivi-v2-home) .mobile-bottom-nav{background:var(--v2-ivory)!important;
 @media(max-width:900px){body:has(.vivi-v2-home) .header-inner{min-height:64px}body:has(.vivi-v2-home) .logo{font-size:23px}body:has(.vivi-v2-home) .head-actions{gap:0}body:has(.vivi-v2-home) .head-actions button{min-width:40px}.v2-hero{min-height:460px}.v2-shades{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 15px}.v2-section{padding-block:45px}.v2-mood-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.vivi-v2-home .products-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}}
 @media(max-width:650px){body:has(.vivi-v2-home) .header-inner{padding-inline:12px;gap:3px}body:has(.vivi-v2-home) .logo{font-size:21px;letter-spacing:.06em}body:has(.vivi-v2-home) .head-actions button{min-width:34px}body:has(.vivi-v2-home) .head-actions button svg{width:18px}.v2-hero{display:flex;flex-direction:column-reverse;min-height:0}.v2-hero-photo{height:clamp(345px,92vw,490px);min-height:0}.v2-hero-copy{padding:30px 22px 34px}.v2-hero h1{font-size:46px}.v2-hero-copy>p:not(.v2-kicker){font-size:14px;margin:15px 0 20px}.v2-hero-actions{gap:8px 16px}.v2-section{padding:37px 18px}.v2-section-heading{margin-bottom:20px;align-items:center}.v2-section-heading h2{font-size:28px}.v2-section-heading .v2-textlink{font-size:11px;flex-shrink:0}.v2-shades{gap:18px 10px}.v2-shade{font-size:12px}.v2-shade img{max-width:79px}.vivi-v2-home .products-grid{gap:18px 12px}.vivi-v2-home .vv-shop-card .product-meta h3{font-size:14px}.vivi-v2-home .vv-card-interactions button{font-size:10px;padding:6px}.vivi-v2-home .vv-card-cta{font-size:10px}.v2-mirror{display:block;margin-inline:18px}.v2-mirror-visual{min-height:340px}.v2-mirror-copy{padding:26px 22px}.v2-mood-grid{gap:20px 12px}.v2-story{grid-template-columns:1fr;gap:15px}.v2-mood-card strong{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.vivi-v2-home *{transition:none!important;scroll-behavior:auto!important}}
+
+/* Phase 3 refinement: editorial shade swatches and upcoming collection. */
+.v2-upcoming{padding-top:48px;padding-bottom:44px}
+.v2-upcoming .v2-kicker{margin:0 0 8px}
+.v2-upcoming-subtitle{margin:10px 0 0!important}
+.v2-upcoming-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}
+.v2-upcoming-card{min-width:0}
+.v2-upcoming-photo{aspect-ratio:3/4;background:#eee1e4;overflow:hidden}
+.v2-upcoming-photo img{width:100%;height:100%;display:block;object-fit:cover;object-position:50% 35%}
+.v2-upcoming-placeholder{height:100%;display:grid;place-items:center;padding:20px;color:var(--v2-muted);font-size:12px;text-align:center}
+.v2-upcoming-card h3{font-size:15px;font-weight:600;line-height:1.4;margin:12px 0 2px;color:var(--v2-ink);text-transform:none}
+.v2-upcoming-card p{font-size:12px;color:var(--v2-berry);margin:0}
+.v2-upcoming-toggle{display:flex;width:max-content;max-width:100%;margin:30px auto 0;background:transparent;color:var(--v2-berry)}
+.v2-upcoming-toggle:hover{background:var(--v2-pink)}
+.v2-upcoming .v2-section-heading{scroll-margin-top:100px}
+.v2-shade-section{border-top:1px solid var(--v2-line);padding-top:48px}
+.v2-shades{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.v2-shade{display:flex;flex-direction:column;align-items:stretch;text-align:left;gap:0;background:transparent;cursor:pointer}
+.v2-shade-photo{aspect-ratio:2.4/1;overflow:hidden;background:var(--v2-pink)}
+.v2-shade img{display:block;width:100%;height:100%;max-width:none;aspect-ratio:auto;border:0;outline:0;border-radius:0;object-fit:cover;transition:transform .25s}
+.v2-shade[data-color="Pink"] img{transform:scale(1.75);transform-origin:4% 62%}
+.v2-shade:hover img{outline:0;transform:scale(1.05)}
+.v2-shade[data-color="Pink"]:hover img{transform:scale(1.84)}
+.v2-shade>span{display:flex;align-items:center;justify-content:space-between;color:var(--v2-ink);padding:12px 0 10px;border-bottom:1px solid var(--v2-line);font-size:14px}
+.v2-shade>span svg{color:var(--v2-berry);flex-shrink:0}
+@media(max-width:650px){.v2-upcoming{padding-top:35px}.v2-upcoming-grid,.v2-shades{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.v2-upcoming-card h3{font-size:13px}.v2-shade>span{font-size:12px}.v2-upcoming-subtitle{font-size:13px!important}.v2-shade-section{padding-top:35px}}

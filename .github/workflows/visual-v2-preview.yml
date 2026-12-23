@@ -17,6 +17,8 @@ jobs:
       - run: npm ci --no-audit --no-fund
       - run: npm test
       - run: npm run build:pages
+        env:
+          VITE_VIVILENS_UPCOMING_PREVIEW: "true"
       - run: npm run check:seo
       - name: Upload preview build
         uses: actions/upload-artifact@v4

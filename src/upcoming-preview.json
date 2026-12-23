@@ -1,0 +1,242 @@
+[
+  {
+    "slug": "draft-trueblue",
+    "name": "TRUE BLUE",
+    "cover": true
+  },
+  {
+    "slug": "draft-mochaview",
+    "name": "MOCHA VIEW",
+    "cover": true
+  },
+  {
+    "slug": "draft-lovelypink",
+    "name": "Lovely pink",
+    "cover": true
+  },
+  {
+    "slug": "draft-musegreen",
+    "name": "Muse Green",
+    "cover": true
+  },
+  {
+    "slug": "draft-stormygray",
+    "name": "Stormy Gray",
+    "cover": true
+  },
+  {
+    "slug": "draft-glassyviolet",
+    "name": "Glassy Violet",
+    "cover": true
+  },
+  {
+    "slug": "draft-softmeshblue",
+    "name": "Soft Mesh Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-moonbeige",
+    "name": "Moon Beige",
+    "cover": true
+  },
+  {
+    "slug": "draft-glassyblue",
+    "name": "Glassy Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-smoothieblue",
+    "name": "Smoothie Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-smoothiegray",
+    "name": "Smoothie Gray",
+    "cover": true
+  },
+  {
+    "slug": "draft-tokyblue",
+    "name": "Toky Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-smoothiebrown",
+    "name": "Smoothie Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-cloudkissblue",
+    "name": "Cloud Kiss Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-xamtay",
+    "name": "Xám Tây",
+    "cover": true
+  },
+  {
+    "slug": "draft-glassyred",
+    "name": "Glassy Red",
+    "cover": true
+  },
+  {
+    "slug": "draft-xamvien",
+    "name": "Xám Viền",
+    "cover": true
+  },
+  {
+    "slug": "draft-tearsviolet",
+    "name": "Tears Violet",
+    "cover": true
+  },
+  {
+    "slug": "draft-tokybrown",
+    "name": "Toky Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-rainbowbrown",
+    "name": "Rainbow Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-lattebrown",
+    "name": "Latte Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-cloudkissbrown",
+    "name": "CLOUD KISS BROWN",
+    "cover": true
+  },
+  {
+    "slug": "draft-starviolet",
+    "name": "Star Violet",
+    "cover": true
+  },
+  {
+    "slug": "draft-skyveliblue",
+    "name": "Sky Veli Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-fairyred",
+    "name": "Fairy Red",
+    "cover": true
+  },
+  {
+    "slug": "draft-nautaysang",
+    "name": "Nâu Tây Sáng",
+    "cover": true
+  },
+  {
+    "slug": "draft-glamonolive",
+    "name": "Glam On Olive",
+    "cover": true
+  },
+  {
+    "slug": "draft-creamyviolet",
+    "name": "Creamy Violet",
+    "cover": true
+  },
+  {
+    "slug": "draft-milkbrown",
+    "name": "Milk Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-linenshadegray",
+    "name": "Linen Shade Gray",
+    "cover": true
+  },
+  {
+    "slug": "draft-flowersviolet",
+    "name": "Flowers Violet",
+    "cover": true
+  },
+  {
+    "slug": "draft-metrogray",
+    "name": "METRO GRAY",
+    "cover": true
+  },
+  {
+    "slug": "draft-blinkgray",
+    "name": "Blink Gray",
+    "cover": true
+  },
+  {
+    "slug": "draft-seasaltblue",
+    "name": "Sea Salt Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-xamtrong",
+    "name": "Xám trong",
+    "cover": true
+  },
+  {
+    "slug": "draft-prefairypink142",
+    "name": "PRE FAIRY PINK 14.2",
+    "cover": true
+  },
+  {
+    "slug": "draft-memorypink",
+    "name": "Memory Pink",
+    "cover": true
+  },
+  {
+    "slug": "draft-nauvien",
+    "name": "Nâu Viền",
+    "cover": true
+  },
+  {
+    "slug": "draft-woodybrown",
+    "name": "Woody Brown",
+    "cover": true
+  },
+  {
+    "slug": "draft-ennhenhang",
+    "name": "Đen nhẹ nhàng",
+    "cover": true
+  },
+  {
+    "slug": "draft-cloudkissviolet",
+    "name": "CLOUD KISS VIOLET",
+    "cover": true
+  },
+  {
+    "slug": "draft-ashengray",
+    "name": "Ashen Gray",
+    "cover": true
+  },
+  {
+    "slug": "draft-warmhaze",
+    "name": "Warm Haze",
+    "cover": true
+  },
+  {
+    "slug": "draft-green",
+    "name": "Green",
+    "cover": true
+  },
+  {
+    "slug": "draft-oatbrown",
+    "name": "OAT BROWN",
+    "cover": true
+  },
+  {
+    "slug": "draft-peaceblue",
+    "name": "Peace Blue",
+    "cover": true
+  },
+  {
+    "slug": "draft-butterblue",
+    "name": "Butter Blue",
+    "cover": false
+  },
+  {
+    "slug": "draft-switchonblue",
+    "name": "Switch On Blue",
+    "cover": false
+  }
+]

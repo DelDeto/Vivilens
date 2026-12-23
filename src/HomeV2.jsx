@@ -2,11 +2,13 @@ import React,{useEffect,useRef,useState} from 'react';
 import {ArrowRight,Camera,Heart} from 'lucide-react';
 import {moodCollections} from './marketing';
 import './home-v2.css';
+import upcoming from './upcoming-preview.json';
+const showUpcoming=import.meta.env.VITE_VIVILENS_UPCOMING_PREVIEW==='true';
 
 const photo=(slug,role='01')=>'/media-preview/products/'+slug+'/'+role+'.webp';
 const shades=[
- ['Brown','Nâu','milk-tea-brown'],['Gray','Xám','fairy-gray'],['Pink','Hồng','creamy-pink'],['Blue','Xanh dương','clear-sky-blue'],
- ['Green','Xanh lá','frozen-green'],['Black','Đen','baby-black'],['Violet','Tím','racy-violet'],['Other','Phối màu','racy-angel']
+ ['Brown','Nâu','milk-tea-brown','50% 12%'],['Gray','Xám','fairy-gray','50% 48%'],['Pink','Hồng','creamy-pink','50% 60%'],['Blue','Xanh dương','clear-sky-blue','50% 51%'],
+ ['Green','Xanh lá','frozen-green','50% 55%'],['Black','Đen','baby-black','50% 62%'],['Violet','Tím','vampire-violet','50% 72%'],['Other','Phối màu','racy-angel','50% 48%']
 ];
 const curated=['milk-tea-brown','creamy-pink','fairy-gray','clear-sky-blue'];
 const moodImages={everyday:'milk-tea-brown',kbeauty:'creamy-pink',occasion:'fairy-gray',statement:'clear-sky-blue'};
@@ -15,6 +17,22 @@ const simulationSlug='clear-sky-blue';
 
 function Photo({slug,role='01',name,priority=false,...props}){
  return <img src={photo(slug,role)} alt={name||slug.replaceAll('-',' ')} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':'auto'} decoding="async" {...props}/>;
+}
+
+function UpcomingCollection(){
+ const [expanded,setExpanded]=useState(false);
+ const heading=useRef(null);
+ function toggle(){if(expanded){setExpanded(false);heading.current?.scrollIntoView({block:'start'});}else setExpanded(true);}
+ return <section className="v2-section v2-upcoming" aria-labelledby="v2-upcoming-title">
+  <div className="v2-section-heading" ref={heading}><div><p className="v2-kicker">COMING SOON</p><h2 id="v2-upcoming-title">Sắc lens <em>mới.</em></h2><p className="v2-upcoming-subtitle">Khám phá 48 mẫu sắp ra mắt · Chưa mở bán</p></div></div>
+  <div id="v2-upcoming-grid" className="v2-upcoming-grid">
+   {(expanded?upcoming:upcoming.slice(0,8)).map(item=><article className="v2-upcoming-card" key={item.slug}>
+    <div className="v2-upcoming-photo">{item.cover?<Photo slug={item.slug} name={item.name}/>:<div className="v2-upcoming-placeholder">Ảnh đang cập nhật</div>}</div>
+    <h3>{item.name}</h3><p>Sắp ra mắt</p>
+   </article>)}
+  </div>
+  <button className="v2-upcoming-toggle v2-primary" aria-expanded={expanded} aria-controls="v2-upcoming-grid" onClick={toggle}>{expanded?'Thu gọn bộ sưu tập':'Xem tất cả 48 mẫu'} <ArrowRight size={16}/></button>
+ </section>
 }
 
 // Only use the existing renderer on an actual source image. No simulated
@@ -68,8 +86,9 @@ export function HomeV2({products,loading,renderItem,onCatalog,onColor,onCollecti
    </div>
    <button className="v2-hero-photo" onClick={()=>onProduct('milk-tea-brown')} aria-label="Khám phá Milk Tea Brown"><Photo slug="milk-tea-brown" name="Chân dung người mẫu đeo Milk Tea Brown" priority/><span>Milk Tea Brown <ArrowRight size={15}/></span></button>
   </section>
-  <section className="v2-section" aria-labelledby="v2-shades"><div className="v2-section-heading"><h2 id="v2-shades">Chọn sắc mắt của bạn</h2><button className="v2-textlink" onClick={onCatalog}>Tất cả màu <ArrowRight size={15}/></button></div>
-   <div className="v2-shades">{shades.filter(([color])=>!products.length||products.some(p=>p.color===color)).map(([color,label,slug])=><button key={color} onClick={()=>onColor(color)} className="v2-shade"><Photo slug={slug} role="04" name={'Ảnh lens '+label}/><span>{label}</span></button>)}</div>
+  {showUpcoming&&<UpcomingCollection/>}
+  <section className="v2-section v2-shade-section" aria-labelledby="v2-shades"><div className="v2-section-heading"><h2 id="v2-shades">Chọn sắc mắt của bạn</h2><button className="v2-textlink" onClick={onCatalog}>Tất cả màu <ArrowRight size={15}/></button></div>
+   <div className="v2-shades">{shades.filter(([color])=>!products.length||products.some(p=>p.color===color)).map(([color,label,slug,position])=><button key={color} onClick={()=>onColor(color)} className="v2-shade" data-color={color}><div className="v2-shade-photo"><Photo slug={slug} role="04" name={'Ảnh lens '+label} style={{objectPosition:position}}/></div><span>{label}<ArrowRight size={15}/></span></button>)}</div>
   </section>
   <section className="v2-section v2-favorites" id="vivi-edit"><div className="v2-section-heading"><h2>Vivi’s Favorites</h2><button className="v2-textlink" onClick={onCatalog}>Xem tất cả <ArrowRight size={15}/></button></div>
    <div className="products-grid">{cards.map(renderItem)}</div>{loading&&<p role="status">Đang tải sản phẩm…</p>}
