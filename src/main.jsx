@@ -12,6 +12,9 @@ import {matchesStyle,toggleCompare,discoveryEvent,styleOptions} from './discover
 import {QuizInvite,LensQuiz,QuickView,CompareTray,CompareDialog,PurchasePanel,InquiryDialog,InquiryInbox} from './Discovery';
 
 import {HomeV2} from './HomeV2';
+import previewProducts from './upcoming-preview.json';
+const previewEnabled=import.meta.env.VITE_VIVILENS_UPCOMING_PREVIEW==='true';
+const withPreview=rows=>previewEnabled?[...rows,...previewProducts.filter(p=>!rows.some(r=>r.slug===p.slug))]:rows;
 import {moodCollections,collectionFromSearch,collectionPath} from './marketing';
 import {BrandNavigation} from './BrandNavigation';
 import {CheckoutPage,OrderReceipt,CustomerOrders,ProductReviews} from './Checkout';
@@ -28,10 +31,10 @@ const TryOnPage=lazy(()=>import('./TryOnPage'));
 
 const cartKey='vivilens-cart-v1';
 const catalogPageSize=12;
-const initialProducts=readPublicBootstrap();
+const initialProducts=withPreview(readPublicBootstrap());
 // Unverified model previews are browseable, but never buyable.
 function App(){
- const [products,setProducts]=useState(configured?initialProducts:demoProducts),[loading,setLoading]=useState(configured&&!initialProducts.length),[user,setUser]=useState(null),[admin,setAdmin]=useState(false),[page,setPage]=useState(()=>routeFromPath(window.location.pathname).page),[selected,setSelected]=useState(()=>initialProducts.find(p=>p.slug===routeFromPath(window.location.pathname).slug)||null),[category,setCategory]=useState('All'),[period,setPeriod]=useState('All'),[sort,setSort]=useState('featured'),[catalogPage,setCatalogPage]=useState(1),[query,setQuery]=useState(''),[wish,setWish]=useState(()=>{try{return JSON.parse(localStorage.getItem('vivilens-wishlist-v1'))||[]}catch{return []}}),[cart,setCart]=useState(()=>{try{const stored=JSON.parse(localStorage.getItem(cartKey));return Array.isArray(stored)?stored.filter(hasCompleteCartSelection):[]}catch{return []}}),[cartOpen,setCartOpen]=useState(false),[authOpen,setAuthOpen]=useState(false),[authMode,setAuthMode]=useState('login'),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[authBusy,setAuthBusy]=useState(false),[notice,setNotice]=useState(''),[mobileOpen,setMobileOpen]=useState(false),[adminForm,setAdminForm]=useState(null),[adminProducts,setAdminProducts]=useState([]),[adminSearch,setAdminSearch]=useState(''),[adminStatus,setAdminStatus]=useState('draft'),[adminColor,setAdminColor]=useState('All'),[adminPage,setAdminPage]=useState(1),[galleryImages,setGalleryImages]=useState(()=>initialProducts.flatMap(p=>(p.images||[]).map(i=>({...i,product_id:p.id})))),[mediaProduct,setMediaProduct]=useState(null),[variants,setVariants]=useState([]),[adminVariants,setAdminVariants]=useState([]),[variantProduct,setVariantProduct]=useState(null),[variantForm,setVariantForm]=useState(null);
+ const [products,setProducts]=useState(configured?initialProducts:withPreview(demoProducts)),[loading,setLoading]=useState(configured&&!initialProducts.length),[user,setUser]=useState(null),[admin,setAdmin]=useState(false),[page,setPage]=useState(()=>routeFromPath(window.location.pathname).page),[selected,setSelected]=useState(()=>initialProducts.find(p=>p.slug===routeFromPath(window.location.pathname).slug)||null),[category,setCategory]=useState('All'),[period,setPeriod]=useState('All'),[sort,setSort]=useState('featured'),[catalogPage,setCatalogPage]=useState(1),[query,setQuery]=useState(''),[wish,setWish]=useState(()=>{try{return JSON.parse(localStorage.getItem('vivilens-wishlist-v1'))||[]}catch{return []}}),[cart,setCart]=useState(()=>{try{const stored=JSON.parse(localStorage.getItem(cartKey));return Array.isArray(stored)?stored.filter(hasCompleteCartSelection):[]}catch{return []}}),[cartOpen,setCartOpen]=useState(false),[authOpen,setAuthOpen]=useState(false),[authMode,setAuthMode]=useState('login'),[email,setEmail]=useState(''),[password,setPassword]=useState(''),[authBusy,setAuthBusy]=useState(false),[notice,setNotice]=useState(''),[mobileOpen,setMobileOpen]=useState(false),[adminForm,setAdminForm]=useState(null),[adminProducts,setAdminProducts]=useState([]),[adminSearch,setAdminSearch]=useState(''),[adminStatus,setAdminStatus]=useState('draft'),[adminColor,setAdminColor]=useState('All'),[adminPage,setAdminPage]=useState(1),[galleryImages,setGalleryImages]=useState(()=>initialProducts.flatMap(p=>(p.images||[]).map(i=>({...i,product_id:p.id})))),[mediaProduct,setMediaProduct]=useState(null),[variants,setVariants]=useState([]),[adminVariants,setAdminVariants]=useState([]),[variantProduct,setVariantProduct]=useState(null),[variantForm,setVariantForm]=useState(null);
  const [style,setStyle]=useState(()=>collectionFromSearch(window.location.search)?.id||'All'),[quizOpen,setQuizOpen]=useState(false),[quickProduct,setQuickProduct]=useState(null),[compareIds,setCompareIds]=useState(()=>{try{const value=JSON.parse(localStorage.getItem('vivilens-compare-v1')||'[]');return Array.isArray(value)?value.filter(x=>typeof x==='string').slice(0,3):[]}catch{return []}}),[compareOpen,setCompareOpen]=useState(false),[inquiryProduct,setInquiryProduct]=useState(null);
  const [adminSection,setAdminSection]=useState('orders'),[inventoryInitialId,setInventoryInitialId]=useState('');
  const [storeSettings,refreshStoreSettings]=useStoreSettings(supabase);
@@ -49,7 +52,7 @@ function App(){
   if(!error){setAdminVariants(data||[]);setVariants((data||[]).filter(v=>v.active))}
   else notify('Lỗi tải SKU: '+error.message);
  }
- async function loadProducts(){if(!supabase)return;if(!products.length)setLoading(true);const {data,error}=await supabase.from('products').select('*').or('active.eq.true,catalog_visible.eq.true').order('created_at',{ascending:false});if(error)notify('Lỗi tải sản phẩm: '+error.message);else setProducts(data||[]);setLoading(false);await loadGallery();await loadVariants();if(!error)setCatalogLive(true)}
+ async function loadProducts(){if(!supabase)return;if(!products.length)setLoading(true);const {data,error}=await supabase.from('products').select('*').or('active.eq.true,catalog_visible.eq.true').order('created_at',{ascending:false});if(error)notify('Lỗi tải sản phẩm: '+error.message);else setProducts(withPreview(data||[]));setLoading(false);await loadGallery();await loadVariants();if(!error)setCatalogLive(true)}
  async function loadAdminProducts(){if(!supabase)return;const {data,error}=await supabase.from('products').select('*').order('created_at',{ascending:false});if(error)notify('Lỗi tải danh sách quản trị: '+error.message);else setAdminProducts(data||[])}
  async function checkAdmin(uid){if(!supabase||!uid){setAdmin(false);setAdminProducts([]);return}const {data}=await supabase.from('admin_users').select('user_id').eq('user_id',uid).maybeSingle();setAdmin(!!data);if(data){await loadAdminProducts();await loadAdminVariants()}else{setAdminProducts([]);setAdminVariants([])}}
  useEffect(()=>{if(!supabase)return;loadProducts();supabase.auth.getUser().then(({data})=>{setUser(data.user);checkAdmin(data.user?.id)});const {data:{subscription}}=supabase.auth.onAuthStateChange((_event,session)=>{setUser(session?.user||null);checkAdmin(session?.user?.id)});return()=>subscription.unsubscribe()},[]);
@@ -60,7 +63,7 @@ function App(){
  useEffect(()=>{if(products.length)setCompareIds(ids=>[...new Set(ids)].filter(id=>products.some(p=>p.id===id)).slice(0,3))},[products]);
  function startQuiz(){setQuizOpen(true);discoveryEvent('quiz_start')}
  function openQuick(p){setQuizOpen(false);setCompareOpen(false);setQuickProduct(p);discoveryEvent('quick_view_open',{slug:p.slug})}
- function consult(p){setQuickProduct(null);setCompareOpen(false);setInquiryProduct(p);discoveryEvent('consultation_open',{slug:p.slug})}
+ function consult(p){setQuickProduct(null);setCompareOpen(false);if(p.previewOnly){window.location.href='/help/contact?product='+encodeURIComponent(p.name);return;}setInquiryProduct(p);discoveryEvent('consultation_open',{slug:p.slug})}
  function compare(id){const result=toggleCompare(compareIds,id);if(result.full)return notify('Bạn có thể so sánh tối đa 3 mẫu. Bỏ một mẫu để chọn mẫu khác.');setCompareIds(result.ids);discoveryEvent('compare_select',{count:result.ids.length})}
  function resetFilters(){setCategory('All');setPeriod('All');setQuery('');setStyle('All');setSort('featured')}
  function addFromPanel(p,picks){add(p,picks.leftVariantId,picks.rightVariantId,picks)}
@@ -108,6 +111,7 @@ function App(){
   return result;
  },[galleryImages]);
  const photosFor=p=>{
+  if(p.previewOnly)return p.images||[];
   const imgs=photoByProduct.get(p.id)||[];
   if(imgs.length)return imgs;
   const url=String(p.image_url||'');
@@ -238,21 +242,22 @@ function App(){
     <button className="detail-heart" onClick={()=>toggleWish(selected.id)} aria-label={wish.includes(selected.id)?'Bỏ yêu thích':'Thêm yêu thích'} title={wish.includes(selected.id)?'Đã yêu thích':'Yêu thích'}><Heart size={20} fill={wish.includes(selected.id)?"currentColor":"none"}/></button>
    </div>
    <div className="detail-price">{Number(selected.price)>0?<><b>{money(boxPrice(selected))}</b> <span>/ hộp 2 chiếc · {money(Number(selected.price)/2)} / chiếc</span></>:<span className="vv-pending-price">Giá đang cập nhật</span>}</div>
-   <div className="vv-detail-quickfacts"><span>{selected.color}</span>{selected.diameter&&selected.diameter!=='Chưa xác nhận'&&<span>{selected.diameter} mm</span>}{selected.wear_period&&selected.wear_period!=='Chưa xác nhận'&&<span>{selected.wear_period}</span>}</div>
+   <div className="vv-detail-quickfacts"><span>{selected.display_color||selected.color}</span>{selected.diameter&&selected.diameter!=='Chưa xác nhận'&&<span>{selected.diameter} mm</span>}{selected.wear_period&&selected.wear_period!=='Chưa xác nhận'&&<span>{selected.wear_period}</span>}</div>
    <div className="vv-quick-tools"><button onClick={()=>compare(selected.id)} aria-pressed={compareIds.includes(selected.id)}><Scale size={16}/>{compareIds.includes(selected.id)?"Đã chọn so sánh":"So sánh với mẫu khác"}</button></div>
+   {selected.previewOnly&&<p className="vv-dialog-muted">Đường kính, chu kỳ sử dụng và độ có hàng: vui lòng liên hệ Vivi để xác nhận trước khi đặt mua.</p>}
    <ProductTryOn product={selected}/>
    <PurchasePanel product={selected} variants={variants} cart={cart} canShop={canShopProduct(selected)} onAdd={addFromPanel} onConsult={consult} onWish={toggleWish} isSaved={wish.includes(selected.id)}/>
    <details className="vv-product-facts">
     <summary>Chi tiết sản phẩm &amp; hướng dẫn <ChevronRight size={17}/></summary>
     <div className="vv-product-facts-body">
      <ProductEditorial product={selected}/>
-     <div className="specs"><span>Màu sắc <b>{selected.color}</b></span>{selected.diameter&&selected.diameter!=='Chưa xác nhận'&&<span>Đường kính <b>{selected.diameter} mm</b></span>}{selected.wear_period&&selected.wear_period!=='Chưa xác nhận'&&<span>Chu kỳ <b>{selected.wear_period}</b></span>}</div>
+     <div className="specs"><span>Màu sắc <b>{selected.display_color||selected.color}</b></span>{selected.diameter&&selected.diameter!=='Chưa xác nhận'&&<span>Đường kính <b>{selected.diameter} mm</b></span>}{selected.wear_period&&selected.wear_period!=='Chưa xác nhận'&&<span>Chu kỳ <b>{selected.wear_period}</b></span>}</div>
      <small>Lưu ý: màu lens thực tế có thể khác màn hình. Sử dụng theo hướng dẫn phù hợp và thông tin chuyên môn.</small><a className="textlink" href="/help/lens-care">Sử dụng &amp; bảo quản lens <ArrowRight size={14}/></a><a className="textlink" href="/help/shipping">Giao hàng &amp; COD <ArrowRight size={14}/></a><a className="textlink" href="/help/returns">Hỗ trợ đổi trả <ArrowRight size={14}/></a>
     </div>
    </details>
   </div>
  </div>
- <ProductReviews supabase={supabase} product={selected}/>
+ {!selected.previewOnly&&<ProductReviews supabase={supabase} product={selected}/>}
  </main>}
  {page==='tryon'&&<Suspense fallback={<main className="section" role="status">Đang mở phòng thử màu…</main>}><TryOnPage products={products} onProduct={p=>go('detail',p)}/></Suspense>}
  {page==='checkout'&&<CheckoutPage supabase={supabase} cart={cart} onBack={()=>go('catalog')} onPlaced={(order,purchased)=>{track('order_submitted',ecommercePayload(cartDetails.map(c=>({product:c.product,quantity:c.qty}))));setCart(old=>subtractPurchasedCart(old,purchased));loadProducts();go('receipt',order)}}/>}

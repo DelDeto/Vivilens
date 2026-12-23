@@ -1,242 +1,2373 @@
 [
   {
+    "id": "preview-trueblue",
     "slug": "draft-trueblue",
     "name": "TRUE BLUE",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "TRUE BLUE thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-trueblue/01.webp",
+    "images": [
+      {
+        "id": "draft-trueblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-trueblue/01.webp",
+        "alt_text": "TRUE BLUE – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_2452.JPG"
+      },
+      {
+        "id": "draft-trueblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-trueblue/03.webp",
+        "alt_text": "TRUE BLUE – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_5724.JPG"
+      },
+      {
+        "id": "draft-trueblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-trueblue/04.webp",
+        "alt_text": "TRUE BLUE – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_8139.HEIC"
+      }
+    ]
   },
   {
+    "id": "preview-mochaview",
     "slug": "draft-mochaview",
     "name": "MOCHA VIEW",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "MOCHA VIEW thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-mochaview/01.webp",
+    "images": [
+      {
+        "id": "draft-mochaview-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-mochaview/01.webp",
+        "alt_text": "MOCHA VIEW – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_2680.HEIC"
+      },
+      {
+        "id": "draft-mochaview-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-mochaview/03.webp",
+        "alt_text": "MOCHA VIEW – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_1388.JPG"
+      },
+      {
+        "id": "draft-mochaview-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-mochaview/04.webp",
+        "alt_text": "MOCHA VIEW – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của DSCF9702.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-lovelypink",
     "slug": "draft-lovelypink",
     "name": "Lovely pink",
-    "cover": true
+    "color": "Pink",
+    "display_color": "Hồng",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Lovely pink thuộc bộ sưu tập lens màu hồng VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-lovelypink/01.webp",
+    "images": [
+      {
+        "id": "draft-lovelypink-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-lovelypink/01.webp",
+        "alt_text": "Lovely pink – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_2585.JPG"
+      },
+      {
+        "id": "draft-lovelypink-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-lovelypink/02.webp",
+        "alt_text": "Lovely pink – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_2586.JPG"
+      },
+      {
+        "id": "draft-lovelypink-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-lovelypink/03.webp",
+        "alt_text": "Lovely pink – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_2587.JPG"
+      },
+      {
+        "id": "draft-lovelypink-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-lovelypink/04.webp",
+        "alt_text": "Lovely pink – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_2584.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-musegreen",
     "slug": "draft-musegreen",
     "name": "Muse Green",
-    "cover": true
+    "color": "Green",
+    "display_color": "Xanh lá",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Muse Green thuộc bộ sưu tập lens màu xanh lá VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-musegreen/01.webp",
+    "images": [
+      {
+        "id": "draft-musegreen-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-musegreen/01.webp",
+        "alt_text": "Muse Green – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_7719.JPEG"
+      },
+      {
+        "id": "draft-musegreen-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-musegreen/02.webp",
+        "alt_text": "Muse Green – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_7625(1).JPEG"
+      },
+      {
+        "id": "draft-musegreen-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-musegreen/04.webp",
+        "alt_text": "Muse Green – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_7677.JPEG"
+      }
+    ]
   },
   {
+    "id": "preview-stormygray",
     "slug": "draft-stormygray",
     "name": "Stormy Gray",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Stormy Gray thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-stormygray/01.webp",
+    "images": [
+      {
+        "id": "draft-stormygray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-stormygray/01.webp",
+        "alt_text": "Stormy Gray – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_5396.JPG"
+      },
+      {
+        "id": "draft-stormygray-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-stormygray/02.webp",
+        "alt_text": "Stormy Gray – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_6071.JPG"
+      },
+      {
+        "id": "draft-stormygray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-stormygray/03.webp",
+        "alt_text": "Stormy Gray – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_5594.JPG"
+      },
+      {
+        "id": "draft-stormygray-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-stormygray/04.webp",
+        "alt_text": "Stormy Gray – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_5250.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-glassyviolet",
     "slug": "draft-glassyviolet",
     "name": "Glassy Violet",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Glassy Violet thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-glassyviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-glassyviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-glassyviolet/01.webp",
+        "alt_text": "Glassy Violet – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "445360227_17852862852198635_2064463474975540780_n.jpeg"
+      },
+      {
+        "id": "draft-glassyviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-glassyviolet/02.webp",
+        "alt_text": "Glassy Violet – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_1913.jpeg"
+      },
+      {
+        "id": "draft-glassyviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-glassyviolet/03.webp",
+        "alt_text": "Glassy Violet – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_1046.jpeg"
+      },
+      {
+        "id": "draft-glassyviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-glassyviolet/04.webp",
+        "alt_text": "Glassy Violet – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_1879.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-softmeshblue",
     "slug": "draft-softmeshblue",
     "name": "Soft Mesh Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Soft Mesh Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-softmeshblue/01.webp",
+    "images": [
+      {
+        "id": "draft-softmeshblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-softmeshblue/01.webp",
+        "alt_text": "Soft Mesh Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_8484.JPG"
+      },
+      {
+        "id": "draft-softmeshblue-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-softmeshblue/02.webp",
+        "alt_text": "Soft Mesh Blue – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_2202.HEIC"
+      },
+      {
+        "id": "draft-softmeshblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-softmeshblue/03.webp",
+        "alt_text": "Soft Mesh Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_5662.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-moonbeige",
     "slug": "draft-moonbeige",
     "name": "Moon Beige",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Moon Beige thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-moonbeige/01.webp",
+    "images": [
+      {
+        "id": "draft-moonbeige-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-moonbeige/01.webp",
+        "alt_text": "Moon Beige – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_4615.HEIC"
+      },
+      {
+        "id": "draft-moonbeige-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-moonbeige/02.webp",
+        "alt_text": "Moon Beige – 02 Cận cảnh vân lens",
+        "source_filename": "DSC06882.JPG"
+      },
+      {
+        "id": "draft-moonbeige-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-moonbeige/03.webp",
+        "alt_text": "Moon Beige – 03 Lens trên mắt người mẫu",
+        "source_filename": "MOON BEIGE.jpg (2).png"
+      },
+      {
+        "id": "draft-moonbeige-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-moonbeige/04.webp",
+        "alt_text": "Moon Beige – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của After.jpeg"
+      }
+    ]
   },
   {
+    "id": "preview-glassyblue",
     "slug": "draft-glassyblue",
     "name": "Glassy Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Glassy Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-glassyblue/01.webp",
+    "images": [
+      {
+        "id": "draft-glassyblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-glassyblue/01.webp",
+        "alt_text": "Glassy Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_2020.jpeg"
+      },
+      {
+        "id": "draft-glassyblue-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-glassyblue/02.webp",
+        "alt_text": "Glassy Blue – 02 Cận cảnh vân lens",
+        "source_filename": "443889845_468085165630395_8783114240596783945_n.jpeg"
+      },
+      {
+        "id": "draft-glassyblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-glassyblue/03.webp",
+        "alt_text": "Glassy Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_1817.jpeg"
+      },
+      {
+        "id": "draft-glassyblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-glassyblue/04.webp",
+        "alt_text": "Glassy Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_1592.jpeg"
+      }
+    ]
   },
   {
+    "id": "preview-smoothieblue",
     "slug": "draft-smoothieblue",
     "name": "Smoothie Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Smoothie Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-smoothieblue/01.webp",
+    "images": [
+      {
+        "id": "draft-smoothieblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-smoothieblue/01.webp",
+        "alt_text": "Smoothie Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_4857.JPG"
+      },
+      {
+        "id": "draft-smoothieblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-smoothieblue/03.webp",
+        "alt_text": "Smoothie Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_4859.JPG"
+      },
+      {
+        "id": "draft-smoothieblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-smoothieblue/04.webp",
+        "alt_text": "Smoothie Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_4853.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-smoothiegray",
     "slug": "draft-smoothiegray",
     "name": "Smoothie Gray",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Smoothie Gray thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-smoothiegray/01.webp",
+    "images": [
+      {
+        "id": "draft-smoothiegray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-smoothiegray/01.webp",
+        "alt_text": "Smoothie Gray – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_4881.JPG"
+      },
+      {
+        "id": "draft-smoothiegray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-smoothiegray/03.webp",
+        "alt_text": "Smoothie Gray – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_4879.JPG"
+      },
+      {
+        "id": "draft-smoothiegray-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-smoothiegray/04.webp",
+        "alt_text": "Smoothie Gray – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_4883.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-tokyblue",
     "slug": "draft-tokyblue",
     "name": "Toky Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Toky Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-tokyblue/01.webp",
+    "images": [
+      {
+        "id": "draft-tokyblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-tokyblue/01.webp",
+        "alt_text": "Toky Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_6161.JPG"
+      },
+      {
+        "id": "draft-tokyblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-tokyblue/03.webp",
+        "alt_text": "Toky Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_7504.HEIC"
+      },
+      {
+        "id": "draft-tokyblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-tokyblue/04.webp",
+        "alt_text": "Toky Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của DSCF9861.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-smoothiebrown",
     "slug": "draft-smoothiebrown",
     "name": "Smoothie Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Smoothie Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-smoothiebrown/01.webp",
+    "images": [
+      {
+        "id": "draft-smoothiebrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-smoothiebrown/01.webp",
+        "alt_text": "Smoothie Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_4665.JPG"
+      },
+      {
+        "id": "draft-smoothiebrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-smoothiebrown/03.webp",
+        "alt_text": "Smoothie Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_4659.JPG"
+      },
+      {
+        "id": "draft-smoothiebrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-smoothiebrown/04.webp",
+        "alt_text": "Smoothie Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_4658.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-cloudkissblue",
     "slug": "draft-cloudkissblue",
     "name": "Cloud Kiss Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Cloud Kiss Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-cloudkissblue/01.webp",
+    "images": [
+      {
+        "id": "draft-cloudkissblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-cloudkissblue/01.webp",
+        "alt_text": "Cloud Kiss Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_0909.JPG"
+      },
+      {
+        "id": "draft-cloudkissblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-cloudkissblue/03.webp",
+        "alt_text": "Cloud Kiss Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_0439.JPG"
+      },
+      {
+        "id": "draft-cloudkissblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-cloudkissblue/04.webp",
+        "alt_text": "Cloud Kiss Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_6791.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-xamtay",
     "slug": "draft-xamtay",
     "name": "Xám Tây",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Xám Tây thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-xamtay/01.webp",
+    "images": [
+      {
+        "id": "draft-xamtay-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-xamtay/01.webp",
+        "alt_text": "Xám Tây – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_0989.JPG"
+      },
+      {
+        "id": "draft-xamtay-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-xamtay/03.webp",
+        "alt_text": "Xám Tây – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_0988.JPG"
+      },
+      {
+        "id": "draft-xamtay-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-xamtay/04.webp",
+        "alt_text": "Xám Tây – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_0990.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-glassyred",
     "slug": "draft-glassyred",
     "name": "Glassy Red",
-    "cover": true
+    "color": "Other",
+    "display_color": "Đỏ",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Glassy Red thuộc bộ sưu tập lens màu đỏ VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-glassyred/01.webp",
+    "images": [
+      {
+        "id": "draft-glassyred-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-glassyred/01.webp",
+        "alt_text": "Glassy Red – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_1505.jpeg"
+      },
+      {
+        "id": "draft-glassyred-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-glassyred/02.webp",
+        "alt_text": "Glassy Red – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_1907.jpeg"
+      },
+      {
+        "id": "draft-glassyred-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-glassyred/03.webp",
+        "alt_text": "Glassy Red – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_1094.jpeg"
+      },
+      {
+        "id": "draft-glassyred-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-glassyred/04.webp",
+        "alt_text": "Glassy Red – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_1292.jpeg"
+      }
+    ]
   },
   {
+    "id": "preview-xamvien",
     "slug": "draft-xamvien",
     "name": "Xám Viền",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Xám Viền thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-xamvien/01.webp",
+    "images": [
+      {
+        "id": "draft-xamvien-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-xamvien/01.webp",
+        "alt_text": "Xám Viền – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "131FA9B6-3563-40DA-A0B2-E408F70B9681.jpg"
+      },
+      {
+        "id": "draft-xamvien-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-xamvien/03.webp",
+        "alt_text": "Xám Viền – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_3315.PNG"
+      },
+      {
+        "id": "draft-xamvien-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-xamvien/04.webp",
+        "alt_text": "Xám Viền – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "3FF86398-2B0F-4C32-B426-BB72DB44A6B6.jpg"
+      }
+    ]
   },
   {
+    "id": "preview-tearsviolet",
     "slug": "draft-tearsviolet",
     "name": "Tears Violet",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Tears Violet thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-tearsviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-tearsviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-tearsviolet/01.webp",
+        "alt_text": "Tears Violet – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_5779.PNG"
+      },
+      {
+        "id": "draft-tearsviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-tearsviolet/02.webp",
+        "alt_text": "Tears Violet – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_3121.JPG"
+      },
+      {
+        "id": "draft-tearsviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-tearsviolet/03.webp",
+        "alt_text": "Tears Violet – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_4828.JPG"
+      },
+      {
+        "id": "draft-tearsviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-tearsviolet/04.webp",
+        "alt_text": "Tears Violet – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_5542.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-tokybrown",
     "slug": "draft-tokybrown",
     "name": "Toky Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Toky Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-tokybrown/01.webp",
+    "images": [
+      {
+        "id": "draft-tokybrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-tokybrown/01.webp",
+        "alt_text": "Toky Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_7378.JPEG"
+      },
+      {
+        "id": "draft-tokybrown-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-tokybrown/02.webp",
+        "alt_text": "Toky Brown – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_7369.JPEG"
+      },
+      {
+        "id": "draft-tokybrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-tokybrown/03.webp",
+        "alt_text": "Toky Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_2663.JPG"
+      },
+      {
+        "id": "draft-tokybrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-tokybrown/04.webp",
+        "alt_text": "Toky Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_7345.JPEG"
+      }
+    ]
   },
   {
+    "id": "preview-rainbowbrown",
     "slug": "draft-rainbowbrown",
     "name": "Rainbow Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Rainbow Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-rainbowbrown/01.webp",
+    "images": [
+      {
+        "id": "draft-rainbowbrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-rainbowbrown/01.webp",
+        "alt_text": "Rainbow Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_5151.PNG"
+      },
+      {
+        "id": "draft-rainbowbrown-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-rainbowbrown/02.webp",
+        "alt_text": "Rainbow Brown – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_5145.PNG"
+      },
+      {
+        "id": "draft-rainbowbrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-rainbowbrown/03.webp",
+        "alt_text": "Rainbow Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_5197.JPG"
+      },
+      {
+        "id": "draft-rainbowbrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-rainbowbrown/04.webp",
+        "alt_text": "Rainbow Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_5137.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-lattebrown",
     "slug": "draft-lattebrown",
     "name": "Latte Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Latte Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-lattebrown/01.webp",
+    "images": [
+      {
+        "id": "draft-lattebrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-lattebrown/01.webp",
+        "alt_text": "Latte Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_3142.JPG"
+      },
+      {
+        "id": "draft-lattebrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-lattebrown/03.webp",
+        "alt_text": "Latte Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_3143.JPG"
+      },
+      {
+        "id": "draft-lattebrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-lattebrown/04.webp",
+        "alt_text": "Latte Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_3144.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-cloudkissbrown",
     "slug": "draft-cloudkissbrown",
     "name": "CLOUD KISS BROWN",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "CLOUD KISS BROWN thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-cloudkissbrown/01.webp",
+    "images": [
+      {
+        "id": "draft-cloudkissbrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-cloudkissbrown/01.webp",
+        "alt_text": "CLOUD KISS BROWN – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_3504.JPG"
+      },
+      {
+        "id": "draft-cloudkissbrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-cloudkissbrown/03.webp",
+        "alt_text": "CLOUD KISS BROWN – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_3336.JPG"
+      },
+      {
+        "id": "draft-cloudkissbrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-cloudkissbrown/04.webp",
+        "alt_text": "CLOUD KISS BROWN – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của att.PBrrmYRn0Mx3ySVwDTTfexaq8rNA8UfLsh0h-RFFC5s.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-starviolet",
     "slug": "draft-starviolet",
     "name": "Star Violet",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Star Violet thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-starviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-starviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-starviolet/01.webp",
+        "alt_text": "Star Violet – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_9940.PNG"
+      },
+      {
+        "id": "draft-starviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-starviolet/02.webp",
+        "alt_text": "Star Violet – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_9882.JPG"
+      },
+      {
+        "id": "draft-starviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-starviolet/03.webp",
+        "alt_text": "Star Violet – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_9948.PNG"
+      },
+      {
+        "id": "draft-starviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-starviolet/04.webp",
+        "alt_text": "Star Violet – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_5855.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-skyveliblue",
     "slug": "draft-skyveliblue",
     "name": "Sky Veli Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Sky Veli Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-skyveliblue/01.webp",
+    "images": [
+      {
+        "id": "draft-skyveliblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-skyveliblue/01.webp",
+        "alt_text": "Sky Veli Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của Bản sao của Untitled Session2389.jpg"
+      },
+      {
+        "id": "draft-skyveliblue-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-skyveliblue/02.webp",
+        "alt_text": "Sky Veli Blue – 02 Cận cảnh vân lens",
+        "source_filename": "Bản sao của SKY VELI BLUE (20).jpg"
+      },
+      {
+        "id": "draft-skyveliblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-skyveliblue/03.webp",
+        "alt_text": "Sky Veli Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của Bản sao của Untitled Session3044.jpg"
+      },
+      {
+        "id": "draft-skyveliblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-skyveliblue/04.webp",
+        "alt_text": "Sky Veli Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của Bản sao của Untitled Session3015.jpg"
+      }
+    ]
   },
   {
+    "id": "preview-fairyred",
     "slug": "draft-fairyred",
     "name": "Fairy Red",
-    "cover": true
+    "color": "Other",
+    "display_color": "Đỏ",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Fairy Red thuộc bộ sưu tập lens màu đỏ VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-fairyred/01.webp",
+    "images": [
+      {
+        "id": "draft-fairyred-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-fairyred/01.webp",
+        "alt_text": "Fairy Red – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_0302.JPEG"
+      },
+      {
+        "id": "draft-fairyred-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-fairyred/03.webp",
+        "alt_text": "Fairy Red – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_0255.JPEG"
+      },
+      {
+        "id": "draft-fairyred-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-fairyred/04.webp",
+        "alt_text": "Fairy Red – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_0211.JPEG"
+      }
+    ]
   },
   {
+    "id": "preview-nautaysang",
     "slug": "draft-nautaysang",
     "name": "Nâu Tây Sáng",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Nâu Tây Sáng thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-nautaysang/01.webp",
+    "images": [
+      {
+        "id": "draft-nautaysang-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-nautaysang/01.webp",
+        "alt_text": "Nâu Tây Sáng – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_2589.PNG"
+      },
+      {
+        "id": "draft-nautaysang-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-nautaysang/03.webp",
+        "alt_text": "Nâu Tây Sáng – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_2590.PNG"
+      },
+      {
+        "id": "draft-nautaysang-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-nautaysang/04.webp",
+        "alt_text": "Nâu Tây Sáng – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_2591.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-glamonolive",
     "slug": "draft-glamonolive",
     "name": "Glam On Olive",
-    "cover": true
+    "color": "Green",
+    "display_color": "Xanh lá",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Glam On Olive thuộc bộ sưu tập lens màu xanh lá VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-glamonolive/01.webp",
+    "images": [
+      {
+        "id": "draft-glamonolive-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-glamonolive/01.webp",
+        "alt_text": "Glam On Olive – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_8264.JPG"
+      },
+      {
+        "id": "draft-glamonolive-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-glamonolive/02.webp",
+        "alt_text": "Glam On Olive – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_0965.HEIC"
+      },
+      {
+        "id": "draft-glamonolive-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-glamonolive/03.webp",
+        "alt_text": "Glam On Olive – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_7892.JPG"
+      },
+      {
+        "id": "draft-glamonolive-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-glamonolive/04.webp",
+        "alt_text": "Glam On Olive – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của Cận mắt.png"
+      }
+    ]
   },
   {
+    "id": "preview-creamyviolet",
     "slug": "draft-creamyviolet",
     "name": "Creamy Violet",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Creamy Violet thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-creamyviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-creamyviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-creamyviolet/01.webp",
+        "alt_text": "Creamy Violet – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_9041.JPEG"
+      },
+      {
+        "id": "draft-creamyviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-creamyviolet/02.webp",
+        "alt_text": "Creamy Violet – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_7088.JPEG"
+      },
+      {
+        "id": "draft-creamyviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-creamyviolet/03.webp",
+        "alt_text": "Creamy Violet – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_7063.JPEG"
+      },
+      {
+        "id": "draft-creamyviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-creamyviolet/04.webp",
+        "alt_text": "Creamy Violet – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_8940.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-milkbrown",
     "slug": "draft-milkbrown",
     "name": "Milk Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Milk Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-milkbrown/01.webp",
+    "images": [
+      {
+        "id": "draft-milkbrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-milkbrown/01.webp",
+        "alt_text": "Milk Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_5590.PNG"
+      },
+      {
+        "id": "draft-milkbrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-milkbrown/03.webp",
+        "alt_text": "Milk Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_8262.PNG"
+      },
+      {
+        "id": "draft-milkbrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-milkbrown/04.webp",
+        "alt_text": "Milk Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_3662.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-linenshadegray",
     "slug": "draft-linenshadegray",
     "name": "Linen Shade Gray",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Linen Shade Gray thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-linenshadegray/01.webp",
+    "images": [
+      {
+        "id": "draft-linenshadegray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-linenshadegray/01.webp",
+        "alt_text": "Linen Shade Gray – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_3783.HEIC"
+      },
+      {
+        "id": "draft-linenshadegray-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-linenshadegray/02.webp",
+        "alt_text": "Linen Shade Gray – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_2215.HEIC"
+      },
+      {
+        "id": "draft-linenshadegray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-linenshadegray/03.webp",
+        "alt_text": "Linen Shade Gray – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_2880.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-flowersviolet",
     "slug": "draft-flowersviolet",
     "name": "Flowers Violet",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Flowers Violet thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-flowersviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-flowersviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-flowersviolet/01.webp",
+        "alt_text": "Flowers Violet – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_9662.JPEG"
+      },
+      {
+        "id": "draft-flowersviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-flowersviolet/02.webp",
+        "alt_text": "Flowers Violet – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_9341.JPEG"
+      },
+      {
+        "id": "draft-flowersviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-flowersviolet/03.webp",
+        "alt_text": "Flowers Violet – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_9322.JPEG"
+      },
+      {
+        "id": "draft-flowersviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-flowersviolet/04.webp",
+        "alt_text": "Flowers Violet – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_9135.JPEG"
+      }
+    ]
   },
   {
+    "id": "preview-metrogray",
     "slug": "draft-metrogray",
     "name": "METRO GRAY",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "METRO GRAY thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-metrogray/01.webp",
+    "images": [
+      {
+        "id": "draft-metrogray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-metrogray/01.webp",
+        "alt_text": "METRO GRAY – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_8102.JPG"
+      },
+      {
+        "id": "draft-metrogray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-metrogray/03.webp",
+        "alt_text": "METRO GRAY – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_5708.JPG"
+      },
+      {
+        "id": "draft-metrogray-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-metrogray/04.webp",
+        "alt_text": "METRO GRAY – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_8131.HEIC"
+      }
+    ]
   },
   {
+    "id": "preview-blinkgray",
     "slug": "draft-blinkgray",
     "name": "Blink Gray",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Blink Gray thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-blinkgray/01.webp",
+    "images": [
+      {
+        "id": "draft-blinkgray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-blinkgray/01.webp",
+        "alt_text": "Blink Gray – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_5471.PNG"
+      },
+      {
+        "id": "draft-blinkgray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-blinkgray/03.webp",
+        "alt_text": "Blink Gray – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_5470.PNG"
+      },
+      {
+        "id": "draft-blinkgray-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-blinkgray/04.webp",
+        "alt_text": "Blink Gray – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_9942.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-seasaltblue",
     "slug": "draft-seasaltblue",
     "name": "Sea Salt Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Sea Salt Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-seasaltblue/01.webp",
+    "images": [
+      {
+        "id": "draft-seasaltblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-seasaltblue/01.webp",
+        "alt_text": "Sea Salt Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_5800.JPG"
+      },
+      {
+        "id": "draft-seasaltblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-seasaltblue/03.webp",
+        "alt_text": "Sea Salt Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_1028.HEIC"
+      },
+      {
+        "id": "draft-seasaltblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-seasaltblue/04.webp",
+        "alt_text": "Sea Salt Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_9964.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-xamtrong",
     "slug": "draft-xamtrong",
     "name": "Xám trong",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Xám trong thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-xamtrong/01.webp",
+    "images": [
+      {
+        "id": "draft-xamtrong-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-xamtrong/01.webp",
+        "alt_text": "Xám trong – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_2603.PNG"
+      },
+      {
+        "id": "draft-xamtrong-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-xamtrong/03.webp",
+        "alt_text": "Xám trong – 03 Lens trên mắt người mẫu",
+        "source_filename": "977F3EB9-69CE-4F52-BF58-5A45698B83B0.jpg"
+      },
+      {
+        "id": "draft-xamtrong-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-xamtrong/04.webp",
+        "alt_text": "Xám trong – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "FEDAB068-2224-4461-A38B-77F1733711CA.jpg"
+      }
+    ]
   },
   {
+    "id": "preview-prefairypink142",
     "slug": "draft-prefairypink142",
     "name": "PRE FAIRY PINK 14.2",
-    "cover": true
+    "color": "Pink",
+    "display_color": "Hồng",
+    "price": 220000,
+    "diameter": "14.2",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "PRE FAIRY PINK 14.2 thuộc bộ sưu tập lens màu hồng VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-prefairypink142/01.webp",
+    "images": [
+      {
+        "id": "draft-prefairypink142-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-prefairypink142/01.webp",
+        "alt_text": "PRE FAIRY PINK 14.2 – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_1432.JPEG"
+      },
+      {
+        "id": "draft-prefairypink142-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-prefairypink142/03.webp",
+        "alt_text": "PRE FAIRY PINK 14.2 – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_7040.JPG"
+      },
+      {
+        "id": "draft-prefairypink142-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-prefairypink142/04.webp",
+        "alt_text": "PRE FAIRY PINK 14.2 – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "26755840_Unknown.jpeg"
+      }
+    ]
   },
   {
+    "id": "preview-memorypink",
     "slug": "draft-memorypink",
     "name": "Memory Pink",
-    "cover": true
+    "color": "Pink",
+    "display_color": "Hồng",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Memory Pink thuộc bộ sưu tập lens màu hồng VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-memorypink/01.webp",
+    "images": [
+      {
+        "id": "draft-memorypink-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-memorypink/01.webp",
+        "alt_text": "Memory Pink – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_4945.HEIC"
+      },
+      {
+        "id": "draft-memorypink-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-memorypink/02.webp",
+        "alt_text": "Memory Pink – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_2113.HEIC"
+      },
+      {
+        "id": "draft-memorypink-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-memorypink/03.webp",
+        "alt_text": "Memory Pink – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của IMG_8270.JPG"
+      },
+      {
+        "id": "draft-memorypink-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-memorypink/04.webp",
+        "alt_text": "Memory Pink – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_7960.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-nauvien",
     "slug": "draft-nauvien",
     "name": "Nâu Viền",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Nâu Viền thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-nauvien/01.webp",
+    "images": [
+      {
+        "id": "draft-nauvien-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-nauvien/01.webp",
+        "alt_text": "Nâu Viền – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_1409.JPG"
+      },
+      {
+        "id": "draft-nauvien-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-nauvien/03.webp",
+        "alt_text": "Nâu Viền – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_1408.JPG"
+      },
+      {
+        "id": "draft-nauvien-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-nauvien/04.webp",
+        "alt_text": "Nâu Viền – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_0488.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-woodybrown",
     "slug": "draft-woodybrown",
     "name": "Woody Brown",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Woody Brown thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-woodybrown/01.webp",
+    "images": [
+      {
+        "id": "draft-woodybrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-woodybrown/01.webp",
+        "alt_text": "Woody Brown – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của Untitled Session2556.jpg"
+      },
+      {
+        "id": "draft-woodybrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-woodybrown/03.webp",
+        "alt_text": "Woody Brown – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của Untitled Session2606.jpg"
+      },
+      {
+        "id": "draft-woodybrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-woodybrown/04.webp",
+        "alt_text": "Woody Brown – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_9659.PNG"
+      }
+    ]
   },
   {
+    "id": "preview-ennhenhang",
     "slug": "draft-ennhenhang",
     "name": "Đen nhẹ nhàng",
-    "cover": true
+    "color": "Black",
+    "display_color": "Đen",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Đen nhẹ nhàng thuộc bộ sưu tập lens màu đen VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-ennhenhang/01.webp",
+    "images": [
+      {
+        "id": "draft-ennhenhang-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-ennhenhang/01.webp",
+        "alt_text": "Đen nhẹ nhàng – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_1111.JPG"
+      },
+      {
+        "id": "draft-ennhenhang-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-ennhenhang/03.webp",
+        "alt_text": "Đen nhẹ nhàng – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_8367.JPG"
+      },
+      {
+        "id": "draft-ennhenhang-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-ennhenhang/04.webp",
+        "alt_text": "Đen nhẹ nhàng – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "EDE1D9BD-DFC8-42E0-8BB5-F9A593D85D6F.jpeg"
+      }
+    ]
   },
   {
+    "id": "preview-cloudkissviolet",
     "slug": "draft-cloudkissviolet",
     "name": "CLOUD KISS VIOLET",
-    "cover": true
+    "color": "Violet",
+    "display_color": "Tím",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "CLOUD KISS VIOLET thuộc bộ sưu tập lens màu tím VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-cloudkissviolet/01.webp",
+    "images": [
+      {
+        "id": "draft-cloudkissviolet-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-cloudkissviolet/01.webp",
+        "alt_text": "CLOUD KISS VIOLET – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_8561.HEIC"
+      },
+      {
+        "id": "draft-cloudkissviolet-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-cloudkissviolet/02.webp",
+        "alt_text": "CLOUD KISS VIOLET – 02 Cận cảnh vân lens",
+        "source_filename": "DSC06857.JPG"
+      },
+      {
+        "id": "draft-cloudkissviolet-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-cloudkissviolet/03.webp",
+        "alt_text": "CLOUD KISS VIOLET – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_3507.JPG"
+      },
+      {
+        "id": "draft-cloudkissviolet-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-cloudkissviolet/04.webp",
+        "alt_text": "CLOUD KISS VIOLET – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_1112.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-ashengray",
     "slug": "draft-ashengray",
     "name": "Ashen Gray",
-    "cover": true
+    "color": "Gray",
+    "display_color": "Xám",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Ashen Gray thuộc bộ sưu tập lens màu xám VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-ashengray/01.webp",
+    "images": [
+      {
+        "id": "draft-ashengray-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-ashengray/01.webp",
+        "alt_text": "Ashen Gray – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_8052.HEIC"
+      },
+      {
+        "id": "draft-ashengray-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-ashengray/02.webp",
+        "alt_text": "Ashen Gray – 02 Cận cảnh vân lens",
+        "source_filename": "DSC05935.JPG"
+      },
+      {
+        "id": "draft-ashengray-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-ashengray/03.webp",
+        "alt_text": "Ashen Gray – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của Bản sao của IMG_4088.JPG"
+      },
+      {
+        "id": "draft-ashengray-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-ashengray/04.webp",
+        "alt_text": "Ashen Gray – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_7753.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-warmhaze",
     "slug": "draft-warmhaze",
     "name": "Warm Haze",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Warm Haze thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-warmhaze/01.webp",
+    "images": [
+      {
+        "id": "draft-warmhaze-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-warmhaze/01.webp",
+        "alt_text": "Warm Haze – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của Untitled Session2171.jpg"
+      },
+      {
+        "id": "draft-warmhaze-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-warmhaze/02.webp",
+        "alt_text": "Warm Haze – 02 Cận cảnh vân lens",
+        "source_filename": "Bản sao của WARN HAZ (11).jpg"
+      },
+      {
+        "id": "draft-warmhaze-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-warmhaze/03.webp",
+        "alt_text": "Warm Haze – 03 Lens trên mắt người mẫu",
+        "source_filename": "Bản sao của Bản sao của Untitled Session2201.jpg"
+      },
+      {
+        "id": "draft-warmhaze-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-warmhaze/04.webp",
+        "alt_text": "Warm Haze – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "Bản sao của IMG_3876.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-green",
     "slug": "draft-green",
     "name": "Green",
-    "cover": true
+    "color": "Green",
+    "display_color": "Xanh lá",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Green thuộc bộ sưu tập lens màu xanh lá VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-green/01.webp",
+    "images": [
+      {
+        "id": "draft-green-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-green/01.webp",
+        "alt_text": "Green – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_9927.PNG"
+      },
+      {
+        "id": "draft-green-draft-2",
+        "position": 2,
+        "role": 2,
+        "role_label": "Cận cảnh vân lens",
+        "image_url": "/media-preview/products/draft-green/02.webp",
+        "alt_text": "Green – 02 Cận cảnh vân lens",
+        "source_filename": "IMG_4092.JPG"
+      },
+      {
+        "id": "draft-green-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-green/03.webp",
+        "alt_text": "Green – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_8281.PNG"
+      },
+      {
+        "id": "draft-green-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-green/04.webp",
+        "alt_text": "Green – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_4758.JPG"
+      }
+    ]
   },
   {
+    "id": "preview-oatbrown",
     "slug": "draft-oatbrown",
     "name": "OAT BROWN",
-    "cover": true
+    "color": "Brown",
+    "display_color": "Nâu",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "OAT BROWN thuộc bộ sưu tập lens màu nâu VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-oatbrown/01.webp",
+    "images": [
+      {
+        "id": "draft-oatbrown-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-oatbrown/01.webp",
+        "alt_text": "OAT BROWN – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "IMG_4998(1).JPG"
+      },
+      {
+        "id": "draft-oatbrown-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-oatbrown/03.webp",
+        "alt_text": "OAT BROWN – 03 Lens trên mắt người mẫu",
+        "source_filename": "IMG_7603.JPG"
+      },
+      {
+        "id": "draft-oatbrown-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-oatbrown/04.webp",
+        "alt_text": "OAT BROWN – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "IMG_8175.HEIC"
+      }
+    ]
   },
   {
+    "id": "preview-peaceblue",
     "slug": "draft-peaceblue",
     "name": "Peace Blue",
-    "cover": true
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Peace Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "/media-preview/products/draft-peaceblue/01.webp",
+    "images": [
+      {
+        "id": "draft-peaceblue-draft-1",
+        "position": 1,
+        "role": 1,
+        "role_label": "Ảnh đại diện sản phẩm",
+        "image_url": "/media-preview/products/draft-peaceblue/01.webp",
+        "alt_text": "Peace Blue – 01 Ảnh đại diện sản phẩm",
+        "source_filename": "Bản sao của IMG_7017.JPG"
+      },
+      {
+        "id": "draft-peaceblue-draft-3",
+        "position": 3,
+        "role": 3,
+        "role_label": "Lens trên mắt người mẫu",
+        "image_url": "/media-preview/products/draft-peaceblue/03.webp",
+        "alt_text": "Peace Blue – 03 Lens trên mắt người mẫu",
+        "source_filename": " IMG_0025.JPEG"
+      },
+      {
+        "id": "draft-peaceblue-draft-4",
+        "position": 4,
+        "role": 4,
+        "role_label": "Ảnh tổng thể / cận mắt",
+        "image_url": "/media-preview/products/draft-peaceblue/04.webp",
+        "alt_text": "Peace Blue – 04 Ảnh tổng thể / cận mắt",
+        "source_filename": "quality_restoration_20250909004022590.JPEG"
+      }
+    ]
   },
   {
+    "id": "preview-butterblue",
     "slug": "draft-butterblue",
     "name": "Butter Blue",
-    "cover": false
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Butter Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "",
+    "images": []
   },
   {
+    "id": "preview-switchonblue",
     "slug": "draft-switchonblue",
     "name": "Switch On Blue",
-    "cover": false
+    "color": "Blue",
+    "display_color": "Xanh dương",
+    "price": 220000,
+    "diameter": "Chưa xác nhận",
+    "wear_period": "Chưa xác nhận",
+    "stock": 0,
+    "active": false,
+    "catalog_visible": true,
+    "featured": false,
+    "inventory_mode": "product",
+    "previewOnly": true,
+    "description": "Switch On Blue thuộc bộ sưu tập lens màu xanh dương VIVILENS. Xem ảnh thật của mẫu (nếu có) và liên hệ Vivi để xác nhận đường kính, chu kỳ sử dụng, độ cận và tình trạng hàng.",
+    "image_url": "",
+    "images": []
   }
 ]

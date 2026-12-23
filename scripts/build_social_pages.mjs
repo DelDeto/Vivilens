@@ -32,7 +32,5 @@ const draftMedia=JSON.parse(await fs.readFile(path.join(root,'catalog/product_me
 for(const item of draftMedia.filter(p=>!p.existing)){
  if(!/^[a-z0-9-]{1,128}$/.test(item.slug))throw new Error('Invalid draft product slug');
  const directory=path.join(dist,'media-preview','products',item.slug);
- if(process.env.VITE_VIVILENS_UPCOMING_PREVIEW==='true'){
-  for(const file of await fs.readdir(directory).catch(e=>e.code==='ENOENT'?[]:Promise.reject(e)))if(file!=='01.webp')await fs.rm(path.join(directory,file),{recursive:true,force:true});
- }else await fs.rm(directory,{recursive:true,force:true});
+ if(process.env.VITE_VIVILENS_UPCOMING_PREVIEW!=='true')await fs.rm(directory,{recursive:true,force:true});
 }

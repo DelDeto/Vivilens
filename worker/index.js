@@ -1,4 +1,5 @@
 import catalog from '../catalog/seo_catalog.json' with {type:'json'};
+import previewProducts from '../src/upcoming-preview.json' with {type:'json'};
 import {renderSeoDocument} from '../src/seo-render.js';
 import {SITE_ORIGIN} from '../src/social.js';
 import {publicAvailability} from '../src/seo-availability.js';
@@ -30,6 +31,11 @@ export async function handleRequest(request,env,fetchImpl=fetch){
   if(path!==canonicalPath)return Response.redirect(new URL(canonicalPath+requestUrl.search,requestUrl.origin),301);
   const response=await env.ASSETS.fetch(new Request(new URL('/__app-shell',request.url)));
   const base=await boundedText(response,65536);
+  const preview=process.env.VITE_VIVILENS_UPCOMING_PREVIEW==='true'?previewProducts.find(p=>p.slug===slug):null;
+  if(preview){
+   const html=renderSeoDocument(base,{page:'detail',path:canonicalPath,product:preview,products:[preview],origin:requestUrl.origin});
+   return new Response(request.method==='HEAD'?null:html,{status:200,headers:{'content-type':'text/html; charset=utf-8','cache-control':'no-store','x-robots-tag':'noindex, nofollow'}});
+  }
   let product=null,availability=null,status=200;
   try{
    const rows=await publicJson(env,'products',{select:PUBLIC_FIELDS,slug:'eq.'+slug,or:'(active.eq.true,catalog_visible.eq.true)',limit:'1'},fetchImpl);

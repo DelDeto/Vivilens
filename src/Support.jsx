@@ -13,7 +13,7 @@ export function useStoreSettings(supabase){
 export function ContactLinks({settings}){return <div className="vv-contact-links">{settings.contact_phone&&<a href={'tel:'+settings.contact_phone}><Phone size={17}/>{settings.contact_phone}</a>}{settings.contact_email&&<a href={'mailto:'+settings.contact_email}><Mail size={17}/>{settings.contact_email}</a>}{[['zalo_url','Zalo'],['facebook_url','Facebook'],['instagram_url','Instagram']].map(([key,label])=>settings[key]&&<a href={settings[key]} target="_blank" rel="noopener noreferrer" key={key}><MessageCircle size={17}/>{label}</a>)}</div>}
 
 export function SupportForm({supabase,initialTopic='contact'}){
- const [form,setForm]=useState({name:'',phone:'',order_code:'',topic:initialTopic,message:'',consent:false}),[busy,setBusy]=useState(false),[sent,setSent]=useState(false),[error,setError]=useState('');
+ const [form,setForm]=useState({name:'',phone:'',order_code:'',topic:initialTopic,message:initialTopic==='contact'&&new URLSearchParams(window.location.search).get('product')?'Tôi muốn hỏi mua mẫu '+new URLSearchParams(window.location.search).get('product').slice(0,100)+'. Vui lòng xác nhận thông số và tình trạng hàng.':'',consent:false}),[busy,setBusy]=useState(false),[sent,setSent]=useState(false),[error,setError]=useState('');
  const request=useRef(null),submitting=useRef(false);if(!request.current)request.current=randomRequestId();
  const set=(key,value)=>setForm(old=>({...old,[key]:value}));
  useEffect(()=>{setForm(old=>({...old,topic:initialTopic}));setSent(false);request.current=randomRequestId()},[initialTopic]);
