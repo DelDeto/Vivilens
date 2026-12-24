@@ -13,6 +13,14 @@ for(const [name,model] of Object.entries(manifest)){
  let complete=true;
  for(const file of model.files){try{if(sha(await fs.readFile(path.join(folder,file.path)))!==file.sha256)complete=false}catch{complete=false}}
  if(!complete){
+  // Reuse the previously released, pinned model files if the upstream host is unavailable.
+  const deployed='https://fcd7997f.vivilens.pages.dev'+path.posix.dirname(name==='detector'?detectorPath:landmarkPath)+'/';
+  try {
+   for(const file of model.files){const response=await fetch(deployed+file.path,{signal:AbortSignal.timeout(15000)});if(!response.ok)throw new Error('Mirror unavailable');const data=Buffer.from(await response.arrayBuffer());if(sha(data)!==file.sha256)throw new Error('Mirror integrity check failed');await fs.writeFile(path.join(folder,file.path),data)}
+   complete=true;
+  }catch{console.log('Pinned release mirror unavailable; using official archive.');}
+ }
+ if(!complete){
   let archive;try{archive=await fs.readFile(path.join(cache,name+'.tar.gz'))}catch{}
   if(!archive||sha(archive)!==model.archiveSha256){
    const response=await fetch(model.url,{signal:AbortSignal.timeout(55000)});if(!response.ok)throw new Error('Could not download official '+name+' model');
