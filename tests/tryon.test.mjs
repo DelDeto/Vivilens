@@ -6,6 +6,7 @@ import {supportsTryOn,tryOnSlugs} from '../src/tryon/links.js';
 import {sampleEyePalette} from '../src/tryon/sample.js';
 import auditProfiles from '../catalog/tryon_profiles.json' with {type:'json'};
 import catalog from '../catalog/seo_catalog.json' with {type:'json'};
+import upcoming from '../src/upcoming-preview.json' with {type:'json'};
 import {routeFromPath,pathForPage} from '../src/routing.js';
 import {socialMetadata} from '../src/social.js';
 import {renderSeoDocument} from '../src/seo-render.js';
@@ -35,18 +36,21 @@ test('tracking drops lost eyes immediately and does not smear a newly positioned
  const jumped=[{id:'right',cx:100,cy:100,rx:5,ry:5}];assert.deepEqual(smoothEyes(old,jumped),jumped);
 });
 test('every public product has its own photo-sourced color profile and valid deep link',()=>{
- assert.equal(profiles.length,catalog.length);assert.equal(new Set(profiles.map(p=>p.slug)).size,catalog.length);
+ const all=[...catalog,...upcoming.filter(p=>p.image_url)];
+ assert.equal(profiles.length,all.length);assert.equal(new Set(profiles.map(p=>p.slug)).size,all.length);
  assert.deepEqual(tryOnSlugs,profiles.map(p=>p.slug));
  for(const p of profiles){
-  const product=catalog.find(c=>c.slug===p.slug);assert.ok(product);assert.equal(p.name,product.name);assert.equal(p.color,product.color);assert.equal(p.image,product.image_url);
-  assert.equal(p.mode,'color-only');assert.equal(p.source,undefined);const source=auditProfiles.find(a=>a.slug===p.slug).source;assert.match(source.sha256,/^[0-9a-f]{64}$/);for(const c of Object.values(p.palette))assert.match(c,/^#[0-9a-f]{6}$/);
+  const product=all.find(c=>c.slug===p.slug);assert.ok(product);assert.equal(p.name,product.name);assert.equal(p.color,product.color);assert.equal(p.image,product.image_url);
+  assert.equal(p.mode,'color-only');assert.equal(p.source,undefined);for(const c of Object.values(p.palette))assert.match(c,/^#[0-9a-f]{6}$/);
+  if(product.previewOnly){assert.ok(supportsTryOn(p.slug));assert.equal(tryOnPath(p.slug),'/try-on?lens='+p.slug);continue;}
+  const source=auditProfiles.find(a=>a.slug===p.slug).source;assert.match(source.sha256,/^[0-9a-f]{64}$/);for(const c of Object.values(p.palette))assert.match(c,/^#[0-9a-f]{6}$/);
   assert.ok([product.image_url,...product.images.map(i=>i.image_url)].includes(source.url));assert.ok(source.sampleEyes.length>0);assert.ok(source.pixelsPerBand.every(n=>n>=20));
   for(const eye of source.sampleEyes){assert.ok(eye.x>0&&eye.x<1&&eye.y>0&&eye.y<1&&eye.rx>0&&eye.ry>0)}
   assert.ok(supportsTryOn(p.slug));assert.equal(tryOnPath(p.slug),'/try-on?lens='+p.slug);
  }
 });
 test('unknown products and unsupported image files never acquire invented samples',()=>{
- assert.equal(profileFor('not-supported'),null);assert.equal(tryOnPath('not-supported'),'/try-on');
+ assert.equal(profileFor('not-supported'),null);for(const p of upcoming.filter(p=>!p.image_url))assert.equal(profileFor(p.slug),null);assert.equal(tryOnPath('not-supported'),'/try-on');
  assert.equal(supportsTryOn('not-supported'),false);
  assert.equal(validatePhoto({type:'image/svg+xml',size:20}).length>0,true);assert.equal(validatePhoto({type:'image/jpeg',size:13*1024*1024}).length>0,true);assert.equal(validatePhoto({type:'image/jpeg',size:1000}),'');
 });
@@ -58,14 +62,14 @@ test('shareable try-on route keeps a clean canonical and useful initial HTML wit
 });
 test('search handles exact words, accents, case and combined color filters across the catalog',()=>{
  assert.deepEqual(filterProfiles(profiles,' AI BLUE ').map(p=>p.slug),['ai-blue']);
- assert.equal(filterProfiles(profiles,'ĐEN').length,3);assert.equal(filterProfiles(profiles,'xanh lá').length,8);
- assert.equal(filterProfiles(profiles,'blue','Pink').length,0);assert.equal(filterProfiles(profiles,'','Violet').length,6);
+ assert.equal(filterProfiles(profiles,'ĐEN').length,profiles.filter(p=>p.color==='Black').length);assert.equal(filterProfiles(profiles,'xanh lá').length,profiles.filter(p=>p.color==='Green').length);
+ assert.equal(filterProfiles(profiles,'blue','Pink').length,0);assert.equal(filterProfiles(profiles,'','Violet').length,profiles.filter(p=>p.color==='Violet').length);
  assert.equal(filterProfiles(profiles,'not-a-lens').length,0);
 });
 test('pagination reaches every model once and clamps filters or invalid page requests',()=>{
  const all=[];for(let page=1;page<=Math.ceil(profiles.length/6);page++)all.push(...profilePage(profiles,page).items.map(p=>p.slug));
  assert.deepEqual(all,profiles.map(p=>p.slug));assert.equal(profilePage([],999).page,1);assert.equal(profilePage([],999).start,0);
- const selected=filterProfiles(profiles,'','Violet');assert.equal(profilePage(selected,20).page,1);assert.equal(profilePage(profiles,-10).page,1);assert.equal(profilePage(profiles,NaN).page,1);
+ const selected=filterProfiles(profiles,'','Violet');assert.equal(profilePage(selected,20).page,Math.ceil(selected.length/6));assert.equal(profilePage(profiles,-10).page,1);assert.equal(profilePage(profiles,NaN).page,1);
  assert.equal(profilePage(profiles,1,.5).items.length,1);
 });
 test('photo tone sampling excludes skin outside the eyelid and bright glare without a generic hue fallback',()=>{

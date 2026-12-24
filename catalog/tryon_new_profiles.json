@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "draft-trueblue",
+    "name": "TRUE BLUE",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-trueblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#374e60",
+      "mid": "#39455e",
+      "outer": "#3d4e64"
+    }
+  },
+  {
+    "slug": "draft-mochaview",
+    "name": "MOCHA VIEW",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-mochaview/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#281e18",
+      "mid": "#322c2a",
+      "outer": "#60554c"
+    }
+  },
+  {
+    "slug": "draft-lovelypink",
+    "name": "Lovely pink",
+    "color": "Pink",
+    "image": "/media-preview/products/draft-lovelypink/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#533430",
+      "mid": "#745252",
+      "outer": "#684649"
+    }
+  },
+  {
+    "slug": "draft-musegreen",
+    "name": "Muse Green",
+    "color": "Green",
+    "image": "/media-preview/products/draft-musegreen/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#13120b",
+      "mid": "#505246",
+      "outer": "#63655a"
+    }
+  },
+  {
+    "slug": "draft-stormygray",
+    "name": "Stormy Gray",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-stormygray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#848494",
+      "mid": "#7f8494",
+      "outer": "#7f8494"
+    }
+  },
+  {
+    "slug": "draft-glassyviolet",
+    "name": "Glassy Violet",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-glassyviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#626080",
+      "mid": "#636483",
+      "outer": "#3c3b4e"
+    }
+  },
+  {
+    "slug": "draft-softmeshblue",
+    "name": "Soft Mesh Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-softmeshblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#82787a",
+      "mid": "#5b5358",
+      "outer": "#262323"
+    }
+  },
+  {
+    "slug": "draft-moonbeige",
+    "name": "Moon Beige",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-moonbeige/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#332e36",
+      "mid": "#655b60",
+      "outer": "#655b60"
+    }
+  },
+  {
+    "slug": "draft-glassyblue",
+    "name": "Glassy Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-glassyblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#6f9ba7",
+      "mid": "#344250",
+      "outer": "#373c43"
+    }
+  },
+  {
+    "slug": "draft-smoothieblue",
+    "name": "Smoothie Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-smoothieblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#285e6f",
+      "mid": "#90918e",
+      "outer": "#5c5958"
+    }
+  },
+  {
+    "slug": "draft-smoothiegray",
+    "name": "Smoothie Gray",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-smoothiegray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#4c4e50",
+      "mid": "#585f61",
+      "outer": "#9fa7ab"
+    }
+  },
+  {
+    "slug": "draft-tokyblue",
+    "name": "Toky Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-tokyblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#757c86",
+      "mid": "#7f756a",
+      "outer": "#5e575e"
+    }
+  },
+  {
+    "slug": "draft-smoothiebrown",
+    "name": "Smoothie Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-smoothiebrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#a39a97",
+      "mid": "#79635b",
+      "outer": "#624a46"
+    }
+  },
+  {
+    "slug": "draft-cloudkissblue",
+    "name": "Cloud Kiss Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-cloudkissblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#584746",
+      "mid": "#594d50",
+      "outer": "#695a56"
+    }
+  },
+  {
+    "slug": "draft-xamtay",
+    "name": "Xám Tây",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-xamtay/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#6a6a5f",
+      "mid": "#717075",
+      "outer": "#4d3f36"
+    }
+  },
+  {
+    "slug": "draft-glassyred",
+    "name": "Glassy Red",
+    "color": "Other",
+    "image": "/media-preview/products/draft-glassyred/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#7c7975",
+      "mid": "#957274",
+      "outer": "#7a5c5f"
+    }
+  },
+  {
+    "slug": "draft-xamvien",
+    "name": "Xám Viền",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-xamvien/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#312929",
+      "mid": "#38302e",
+      "outer": "#252223"
+    }
+  },
+  {
+    "slug": "draft-tearsviolet",
+    "name": "Tears Violet",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-tearsviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#526265",
+      "mid": "#6c8495",
+      "outer": "#546690"
+    }
+  },
+  {
+    "slug": "draft-tokybrown",
+    "name": "Toky Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-tokybrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#443734",
+      "mid": "#9f9188",
+      "outer": "#7e7b75"
+    }
+  },
+  {
+    "slug": "draft-rainbowbrown",
+    "name": "Rainbow Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-rainbowbrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#8c765c",
+      "mid": "#8c7052",
+      "outer": "#2e1812"
+    }
+  },
+  {
+    "slug": "draft-lattebrown",
+    "name": "Latte Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-lattebrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#46423e",
+      "mid": "#494441",
+      "outer": "#3a352b"
+    }
+  },
+  {
+    "slug": "draft-cloudkissbrown",
+    "name": "CLOUD KISS BROWN",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-cloudkissbrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#5b564a",
+      "mid": "#847763",
+      "outer": "#6f685f"
+    }
+  },
+  {
+    "slug": "draft-starviolet",
+    "name": "Star Violet",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-starviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#42393b",
+      "mid": "#443e42",
+      "outer": "#2d2423"
+    }
+  },
+  {
+    "slug": "draft-skyveliblue",
+    "name": "Sky Veli Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-skyveliblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#0e0e12",
+      "mid": "#505879",
+      "outer": "#302f42"
+    }
+  },
+  {
+    "slug": "draft-fairyred",
+    "name": "Fairy Red",
+    "color": "Other",
+    "image": "/media-preview/products/draft-fairyred/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#4b3836",
+      "mid": "#623639",
+      "outer": "#4e302f"
+    }
+  },
+  {
+    "slug": "draft-nautaysang",
+    "name": "Nâu Tây Sáng",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-nautaysang/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#382722",
+      "mid": "#7f6860",
+      "outer": "#382722"
+    }
+  },
+  {
+    "slug": "draft-glamonolive",
+    "name": "Glam On Olive",
+    "color": "Green",
+    "image": "/media-preview/products/draft-glamonolive/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#241b15",
+      "mid": "#5e5a50",
+      "outer": "#51483b"
+    }
+  },
+  {
+    "slug": "draft-creamyviolet",
+    "name": "Creamy Violet",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-creamyviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#574c59",
+      "mid": "#62556f",
+      "outer": "#9c97ab"
+    }
+  },
+  {
+    "slug": "draft-milkbrown",
+    "name": "Milk Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-milkbrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#6f5149",
+      "mid": "#6a5248",
+      "outer": "#634b4b"
+    }
+  },
+  {
+    "slug": "draft-linenshadegray",
+    "name": "Linen Shade Gray",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-linenshadegray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#34332d",
+      "mid": "#483b2d",
+      "outer": "#413e38"
+    }
+  },
+  {
+    "slug": "draft-flowersviolet",
+    "name": "Flowers Violet",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-flowersviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#795459",
+      "mid": "#927c82",
+      "outer": "#b9adaa"
+    }
+  },
+  {
+    "slug": "draft-metrogray",
+    "name": "METRO GRAY",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-metrogray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#73747c",
+      "mid": "#676670",
+      "outer": "#5b5960"
+    }
+  },
+  {
+    "slug": "draft-blinkgray",
+    "name": "Blink Gray",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-blinkgray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#756058",
+      "mid": "#675753",
+      "outer": "#614b48"
+    }
+  },
+  {
+    "slug": "draft-seasaltblue",
+    "name": "Sea Salt Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-seasaltblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#8694a2",
+      "mid": "#6d7583",
+      "outer": "#969296"
+    }
+  },
+  {
+    "slug": "draft-xamtrong",
+    "name": "Xám trong",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-xamtrong/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#9a7d79",
+      "mid": "#ac9a9d",
+      "outer": "#4d464d"
+    }
+  },
+  {
+    "slug": "draft-prefairypink142",
+    "name": "PRE FAIRY PINK 14.2",
+    "color": "Pink",
+    "image": "/media-preview/products/draft-prefairypink142/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#464445",
+      "mid": "#7a6163",
+      "outer": "#4e4040"
+    }
+  },
+  {
+    "slug": "draft-memorypink",
+    "name": "Memory Pink",
+    "color": "Pink",
+    "image": "/media-preview/products/draft-memorypink/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#362537",
+      "mid": "#6f4843",
+      "outer": "#493639"
+    }
+  },
+  {
+    "slug": "draft-nauvien",
+    "name": "Nâu Viền",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-nauvien/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#432d28",
+      "mid": "#7d7a7f",
+      "outer": "#776c6b"
+    }
+  },
+  {
+    "slug": "draft-woodybrown",
+    "name": "Woody Brown",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-woodybrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#6a625b",
+      "mid": "#736962",
+      "outer": "#594f47"
+    }
+  },
+  {
+    "slug": "draft-ennhenhang",
+    "name": "Đen nhẹ nhàng",
+    "color": "Black",
+    "image": "/media-preview/products/draft-ennhenhang/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#42291a",
+      "mid": "#402b1e",
+      "outer": "#2f2119"
+    }
+  },
+  {
+    "slug": "draft-cloudkissviolet",
+    "name": "CLOUD KISS VIOLET",
+    "color": "Violet",
+    "image": "/media-preview/products/draft-cloudkissviolet/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#382a2c",
+      "mid": "#776769",
+      "outer": "#a19393"
+    }
+  },
+  {
+    "slug": "draft-ashengray",
+    "name": "Ashen Gray",
+    "color": "Gray",
+    "image": "/media-preview/products/draft-ashengray/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#66635d",
+      "mid": "#5e5950",
+      "outer": "#403e39"
+    }
+  },
+  {
+    "slug": "draft-warmhaze",
+    "name": "Warm Haze",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-warmhaze/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#3d1d1a",
+      "mid": "#45333b",
+      "outer": "#45333b"
+    }
+  },
+  {
+    "slug": "draft-green",
+    "name": "Green",
+    "color": "Green",
+    "image": "/media-preview/products/draft-green/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#879284",
+      "mid": "#879284",
+      "outer": "#78877e"
+    }
+  },
+  {
+    "slug": "draft-oatbrown",
+    "name": "OAT BROWN",
+    "color": "Brown",
+    "image": "/media-preview/products/draft-oatbrown/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#5e5049",
+      "mid": "#605048",
+      "outer": "#503f35"
+    }
+  },
+  {
+    "slug": "draft-peaceblue",
+    "name": "Peace Blue",
+    "color": "Blue",
+    "image": "/media-preview/products/draft-peaceblue/01.webp",
+    "mode": "color-only",
+    "palette": {
+      "inner": "#29445f",
+      "mid": "#26506f",
+      "outer": "#25485f"
+    }
+  }
+]
